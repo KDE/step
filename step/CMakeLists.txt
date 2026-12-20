@@ -68,7 +68,7 @@ target_link_libraries(step
     KF6::I18n
     KF6::IconThemes
     KF6::KIOCore
-    KF6::KIOWidgets
+    KF6::Completion
     KF6::TextWidgets
     KF6::Plotting
     KF6::NewStuffWidgets

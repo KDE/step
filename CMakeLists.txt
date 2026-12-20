@@ -28,11 +28,11 @@ include(ECMPoQmTools)
 
 find_package(Qt6 ${QT_MIN_VERSION} REQUIRED NO_MODULE COMPONENTS
     Xml
-    Svg
     OpenGLWidgets
 )
 
 find_package(KF6 ${KF_MIN_VERSION} REQUIRED COMPONENTS
+    Completion
     Crash
     Config
     I18n
