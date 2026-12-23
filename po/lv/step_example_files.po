@@ -2,13 +2,14 @@
 # This file is distributed under the same license as the step package.
 #
 # SPDX-FileCopyrightText: 2025 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: step\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-08 02:53+0000\n"
-"PO-Revision-Date: 2025-03-31 17:20+0300\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-20 12:23+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -80,7 +81,7 @@ msgstr "1.disks"
 #, kde-format
 msgctxt "name"
 msgid "tracer1"
-msgstr "1.trasētājs"
+msgstr "1.izsekotājs"
 
 #: examples/brownian.step:427 examples/doublependulum.step:66
 #: examples/eightpendula.step:203 examples/fourpendula.step:126
@@ -174,7 +175,7 @@ msgstr "1.piezīme"
 #, kde-format
 msgctxt "HTML:p"
 msgid "Double pendulum example"
-msgstr "Divu svārstu piemērs"
+msgstr "Dubultsvārsta piemērs"
 
 #: examples/eightpendula.step:4
 #, kde-format
@@ -530,7 +531,7 @@ msgstr "4.piezīme"
 #, kde-format
 msgctxt "HTML:p"
 msgid "<span style=\" font-size:medium;\">Macroscopic quantities:</span>"
-msgstr "<span style=\" font-size:medium;\">Makroskopiskās īpašības:</span>"
+msgstr "<span style=\" font-size:medium;\">Makroskopiskie lielumi:</span>"
 
 #: examples/gas.step:353 tutorials/tutorial1.step:123
 #: tutorials/tutorial5.step:105
@@ -557,7 +558,7 @@ msgctxt "HTML:p"
 msgid ""
 "(run simulation for ~20 seconds and compare spring tension with pressure)"
 msgstr ""
-"(darbiniet simulatoru aptuveni ~20 sekunžu un salīdziniet atsperes spriegumu "
+"(darbiniet simulāciju aptuveni 20 sekundes un salīdziniet atsperes spriegumu "
 "ar spiedienu)"
 
 #: examples/graph.step:59
@@ -570,7 +571,7 @@ msgstr "2.grafiks"
 #, kde-format
 msgctxt "HTML:p"
 msgid "Phase diagram"
-msgstr "Fāžu stāvokļa diagramma"
+msgstr "Fāžu diagramma"
 
 #: examples/graph.step:101
 #, kde-format
@@ -586,7 +587,7 @@ msgid ""
 "potential as gas. Notice how sometimes a particle leaves the drop - it is "
 "evaporation."
 msgstr ""
-"Šo mazo šķidruma pilieni brīvā telpā simulē, izmantojot to pašu potenciālu, "
+"Šo mazo šķidruma pilienu brīvā telpā simulē, izmantojot to pašu potenciālu, "
 "kāds ir gāzei. Ievēro, ka reizēm daļiņa pilienu atstāj — tā ir iztvaikošana."
 
 #: examples/lissajous.step:39 examples/wave.step:423
@@ -600,7 +601,7 @@ msgstr "2.atspere"
 #, kde-format
 msgctxt "name"
 msgid "controller1"
-msgstr "1.kontrolieris"
+msgstr "1.kontrolleris"
 
 #: examples/lissajous.step:94
 #, kde-format
@@ -617,7 +618,7 @@ msgid ""
 "1.7778, 1.5625, 0.6944"
 msgstr ""
 "Maini 1. atsperes stingrumu un aplūko,\n"
-"kā mainās līkne. Pamēģini šīs vērtības:<br></br>1, 1,25, 1,7778, 1,5625, "
+"kā mainās līkne. Pamēģini šīs vērtības:<br></br>1, 2,25, 1,7778, 1,5625, "
 "0,6944"
 
 #: examples/motor.step:43 examples/motor1.step:23 tutorials/tutorial4.step:47
@@ -666,13 +667,13 @@ msgstr "<img src=\"img:1\"></img>"
 #, kde-format
 msgctxt "name"
 msgid "img:0"
-msgstr "att.:0"
+msgstr "img:0"
 
 #: examples/note.step:33
 #, kde-format
 msgctxt "name"
 msgid "img:1"
-msgstr "att.:1"
+msgstr "img:1"
 
 #: examples/resonance.step:11
 #, kde-format
@@ -1278,7 +1279,7 @@ msgid ""
 "will vanish because springs have damping."
 msgstr ""
 "Simulācijas sākumā vilnis sākas no sarkanās daļiņas. Zilā daļiņa vilni "
-"atsitīs, liekot tam skriet pretējā virzienā līdz tas atkal atsitas pret "
+"atsitīs, liekot tam skriet pretējā virzienā, līdz tas atkal atsitas pret "
 "sarkano daļiņu. Pēc kāda laika vilnis izbeigsies, jo atsperes to pakāpeniski "
 "apslāpēs."
 
@@ -1286,7 +1287,7 @@ msgstr ""
 #, kde-format
 msgctxt "HTML:p"
 msgid "The graph shows oscillations of the green particle"
-msgstr "Grafikas rāda zaļās daļiņas svārstības"
+msgstr "Grafiks rāda zaļās daļiņas svārstības"
 
 #: tutorials/tutorial1.step:32
 #, kde-format
@@ -1321,9 +1322,9 @@ msgid ""
 "can drag the little gray square at the end of the velocity arrow to change "
 "the velocity."
 msgstr ""
-"- Klikšķini uz kāda no diskiem, lai to atlasītu. Pēc atlasīšanas uz tā būs "
+"- Klikšķini uz viena no diskiem, lai to atlasītu. Pēc atlasīšanas uz tā būs "
 "redzamas divas bultas: zilā bulta norāda ātrumu, bet sarkanā — tā "
-"paātrinājumu. Pamēģini pavilk pelēko kvadrātu ātrumu virziena galā, lai "
+"paātrinājumu. Pamēģini pavilkt pelēko kvadrātiņu ātruma bultas galā, lai "
 "mainītu tā ātrumu."
 
 #: tutorials/tutorial1.step:49 tutorials/tutorial1.step:63
@@ -1366,7 +1367,7 @@ msgctxt "HTML:p"
 msgid ""
 "- Try to change the system in a way to make the disks spining around the "
 "center of the system."
-msgstr "- Mēģini mainīt sistēmu tā, lai disks grieztos ap sistēmas centru."
+msgstr "- Mēģini mainīt sistēmu tā, lai diski grieztos ap sistēmas centru."
 
 #: tutorials/tutorial1.step:80
 #, kde-format
@@ -1375,7 +1376,7 @@ msgid ""
 "- Now try to change the properties of the spring in order to make its length "
 "constant while the disks are spinning."
 msgstr ""
-"- Tagad mēģini mainīt atsperes īpašības, lai diska griešanās laikā tās "
+"- Tagad mēģini mainīt atsperes īpašības, lai disku griešanās laikā tās "
 "garums būtu nemainīgs."
 
 #: tutorials/tutorial1.step:93
@@ -1393,7 +1394,7 @@ msgid ""
 "corner of scene"
 msgstr ""
 "- Lai izveidotu ķermeni, klikšķini uz tā ikonas Paletes panelī un seko "
-"informācijas lodziņā ekrāna kreisajā augšējā stūrī sniegtajām norādēm."
+"informācijas lodziņā ainas kreisajā augšējā stūrī sniegtajām norādēm."
 
 #: tutorials/tutorial1.step:95
 #, kde-format
@@ -1441,7 +1442,7 @@ msgstr "<span style=\" font-size:14pt; font-weight:600;\">2. pamācība</span>"
 #, kde-format
 msgctxt "HTML:p"
 msgid "<span style=\" font-size:12pt;\">Controllers and Graphs</span>"
-msgstr "<span style=\" font-size:12pt;\">Kontrolieri un grafiki</span>"
+msgstr "<span style=\" font-size:12pt;\">Kontrolleri un grafiki</span>"
 
 #: tutorials/tutorial2.step:96
 #, kde-format
@@ -1456,8 +1457,8 @@ msgid ""
 "- Change the stiffness of the spring by moving the slider just below the "
 "bodies. You can also change it by pressing \"Q\" and \"W\" keys!"
 msgstr ""
-"- Maini atsperes stingrību, pārvietojot slīdni zem ķermeņiem. Varat to "
-"mainīt arī ar Q un W taustiņiem!"
+"- Maini atsperes stingrību, pārvietojot slīdni zem ķermeņiem. Vari to mainīt "
+"arī ar Q un W taustiņiem!"
 
 #: tutorials/tutorial2.step:98
 #, kde-format
@@ -1472,13 +1473,13 @@ msgstr ""
 #, kde-format
 msgctxt "HTML:p"
 msgid "<span style=\" font-weight:600;\">Controller</span>"
-msgstr "<span style=\" font-weight:600;\">Kontrolieris</span>"
+msgstr "<span style=\" font-weight:600;\">Kontrolleris</span>"
 
 #: tutorials/tutorial2.step:112
 #, kde-format
 msgctxt "HTML:p"
 msgid "- Create a new controller on the scene."
-msgstr "- Pievieno ainai jaunu kontrolieri."
+msgstr "- Pievieno ainai jaunu kontrolleri."
 
 #: tutorials/tutorial2.step:113
 #, kde-format
@@ -1488,7 +1489,7 @@ msgid ""
 "\" from the context menu."
 msgstr ""
 "- Klikšķini uz tā ar peles labo pogu un izvēlnē izvēlies „Konfigurēt "
-"kontrolieri“."
+"kontrolleri“."
 
 #: tutorials/tutorial2.step:114
 #, kde-format
@@ -1497,7 +1498,7 @@ msgid ""
 "- Select mass of the particle1 as the data source, adjust the range and "
 "assign keyboard shortcuts."
 msgstr ""
-"- Kā datu avotu norādi 1.daļiņas masu, koriģēt diapazonu un piešķir "
+"- Kā datu avotu norādi 1.daļiņas masu, koriģē diapazonu un piešķir "
 "tastatūras saīsnes."
 
 #: tutorials/tutorial2.step:115
@@ -1542,7 +1543,7 @@ msgstr "<span style=\" font-size:14pt; font-weight:600;\">3. pamācība</span>"
 #, kde-format
 msgctxt "HTML:p"
 msgid "<span style=\" font-size:12pt;\">Rigid bodies and tracers</span>"
-msgstr "<span style=\" font-size:12pt;\">Cieti ķermeņi un trasētāji</span>"
+msgstr "<span style=\" font-size:12pt;\">Cieti ķermeņi un izsekotāji</span>"
 
 #: tutorials/tutorial3.step:79
 #, kde-format
@@ -1557,14 +1558,14 @@ msgid ""
 "- When the rigid body is selected you see three gray handlers on it. Using "
 "them you can change velocity, angle and angular velocity of the body."
 msgstr ""
-"- Pēc cieta ķermeņa atlasīšanas uz tā redzēsiet pelēkus četrstūrus. Tie ļauj "
-"mainīt ķermeņa ātrumu, leņķi un leņķisko ātrumu."
+"- Pēc cieta ķermeņa atlasīšanas uz tā redzēsi trīs pelēkus kvadrātiņus. Tie "
+"ļauj mainīt ķermeņa ātrumu, leņķi un leņķisko ātrumu."
 
 #: tutorials/tutorial3.step:93
 #, kde-format
 msgctxt "HTML:p"
 msgid "<span style=\" font-weight:600;\">Tracer</span>"
-msgstr "<span style=\" font-weight:600;\">Trasētājs</span>"
+msgstr "<span style=\" font-weight:600;\">Izsekotājs</span>"
 
 #: tutorials/tutorial3.step:94
 #, kde-format
@@ -1573,8 +1574,8 @@ msgid ""
 "- Tracer is a tool to show trajectory of a given point on a rigid body. Turn "
 "on the simulation to see it in action."
 msgstr ""
-"- Trasētājs ir rīks, kas rāda noteikta punkta uz cietā ķermeņa trajektoriju. "
-"Sāciet simulāciju, lai redzētu, kā tas darbojas."
+"- Izsekotājs ir rīks, kas rāda noteikta punkta uz cietā ķermeņa "
+"trajektoriju. Sāc simulāciju, lai redzētu, kā tas darbojas."
 
 #: tutorials/tutorial3.step:95
 #, kde-format
@@ -1593,13 +1594,13 @@ msgid ""
 "- Attach one more tracer to the box and compare trajectories of different "
 "points."
 msgstr ""
-"- Pievieno kastei jaunu trasētāju un salīdzini dažādu punktu trajektorijas."
+"- Pievieno kastei jaunu izsekotāju un salīdzini dažādu punktu trajektorijas."
 
 #: tutorials/tutorial4.step:77
 #, kde-format
 msgctxt "name"
 msgid "controller2"
-msgstr "2.kontrolieris"
+msgstr "2.kontrolleris"
 
 #: tutorials/tutorial4.step:100
 #, kde-format
@@ -1623,7 +1624,7 @@ msgstr "<span style=\" font-weight:600;\">Lineārs motors</span>"
 #, kde-format
 msgctxt "HTML:p"
 msgid "- A linear motor applies a constant force to a given point on a body."
-msgstr "- Lineārs motors pielieto konstantu spēku dotam ķermeņa punktam."
+msgstr "- Lineārs motors pieliek konstantu spēku dotam ķermeņa punktam."
 
 #: tutorials/tutorial4.step:116
 #, kde-format
@@ -1651,7 +1652,7 @@ msgstr "<span style=\" font-weight:600;\">Apļveida motors</span>"
 #, kde-format
 msgctxt "HTML:p"
 msgid "- A circular motor applies a constant angular momentum to a body."
-msgstr "- Apļveida motors ķermenim pielieto konstantu griešanās momentu."
+msgstr "- Apļveida motors pieliek ķermenim konstantu griešanās momentu."
 
 #: tutorials/tutorial4.step:133
 #, kde-format
@@ -1714,7 +1715,7 @@ msgstr "<span style=\" font-size:12pt;\">Savienojumi</span>"
 msgctxt "HTML:p"
 msgid "- Create graphs to display coordinates of particles in double pendulum."
 msgstr ""
-"- Izveido grafikus, kuros būtu redzamas dubulta svārsta daļu koordinātas."
+"- Izveido grafikus, kuros būtu redzamas dubultsvārsta daļiņu koordinātas."
 
 #: tutorials/tutorial5.step:80
 #, kde-format
@@ -1723,7 +1724,7 @@ msgid ""
 "- Create triple pendulum by attaching one more particle to the particle2 "
 "using the stick."
 msgstr ""
-"- Izveido trīskāršu svārstu, ar stieni pie 2.daliņas pievienojot vēl vienu "
+"- Izveido trīskāršu svārstu, ar stieni pie 2.daļiņas pievienojot vēl vienu "
 "daļiņu."
 
 #: tutorials/tutorial5.step:81
@@ -1756,7 +1757,7 @@ msgstr ""
 #, kde-format
 msgctxt "HTML:p"
 msgid "- An anchor is a joint that fixes the position of the body."
-msgstr "- Enkurs is savienojums, kas nofiksē ķermeņa pozīciju."
+msgstr "- Enkurs ir savienojums, kas nofiksē ķermeņa pozīciju."
 
 #: tutorials/tutorial5.step:117
 #, kde-format

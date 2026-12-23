@@ -2,13 +2,14 @@
 # This file is distributed under the same license as the step package.
 #
 # SPDX-FileCopyrightText: 2025 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: step\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-08 02:53+0000\n"
-"PO-Revision-Date: 2025-04-01 18:59+0300\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-20 12:23+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -129,14 +130,14 @@ msgid ""
 "\t</ul>"
 msgstr ""
 "<ul>\n"
-"\t\t<li><b>pozīcija:</b> Daļiņas X/Y pozīcijā attiecībā pret <a href="
+"\t\t<li><b>pozīcija:</b> daļiņas X/Y novietojums relatīvi pret <a href="
 "\"objinfo:World\">pasaules</a> centru.</li>\n"
 "\t\t<li><b>ātrums:</b> daļiņas ātrums. Mērvienība: metri sekundē.</li>\n"
 "\t\t<li><b>spēks:</b> spēks, ar kādu daļiņa pārvietojas.</li>\n"
 "\t\t<li><b>masa:</b> daļiņas masa. Tā ietekmē spēku, ar kādu daļiņa "
 "mijiedarbojas ar citiem ķermeņiem.</li>\n"
-" \t\t<li><b>lādiņš:</b> pozitīvās vai negatīvās enerģijas daudzums daļiņā. "
-"Vienība: kulons.</li>\n"
+" \t\t<li><b>lādiņš:</b> daļiņā esošās pozitīvās vai negatīvās elektrības "
+"daudzums. Vienība: kulons.</li>\n"
 "\t</ul>"
 
 #: objectinfo/coulombforce.html:6
@@ -190,7 +191,7 @@ msgstr "Disks"
 #, kde-format
 msgctxt "disk.html:p"
 msgid "A rigid disk with a unique name and the following parameters:"
-msgstr "Ciets diska ar unikālu nosaukumu un šādiem parametriem:"
+msgstr "Ciets disks ar unikālu nosaukumu un šādiem parametriem:"
 
 #: objectinfo/disk.html:21
 #, kde-format
@@ -257,7 +258,7 @@ msgid ""
 msgstr ""
 "Gāze ir <a href=\"objinfo:GasParticle\">gāzes daļiņu</a> kopums. Ar gāzi ir "
 "saistīts <a href=\"objinfo:GasLJForce\">spēks</a>. Lai pievienotu gāzes "
-"daļiņas, spied peles labo taustiņu uz gāzes un klikšķini uz „Izveidot "
+"daļiņas, ar peles labo pogu klikšķini uz gāzes un klikšķini uz „Izveidot "
 "daļiņas“."
 
 #: objectinfo/gas.html:10
@@ -269,7 +270,7 @@ msgid ""
 "Jones potential</a>."
 msgstr ""
 "Lai uzzinātu vairāk par to, kā tiek aprēķināti gāzes spēki, apskatiet lapu "
-"<a href=\"https://en.wikipedia.org/wiki/Lennard-Jones_potential\">Lennarda—"
+"<a href=\"https://en.wikipedia.org/wiki/Lennard-Jones_potential\">Lenarda-"
 "Džonsa potenciāls (angļu valodā)</a>."
 
 #: objectinfo/gasljforce.html:6
@@ -287,7 +288,7 @@ msgid ""
 "for this force:"
 msgstr ""
 "Šis spēks simulē <a href=\"https://en.wikipedia.org/wiki/Lennard-"
-"Jones_potential\">Lennarda—Džonsa potenciālu</a>. Šim spēkam ir trīs "
+"Jones_potential\">Lenarda-Džonsa potenciālu</a>. Šim spēkam ir trīs "
 "parametri:"
 
 #: objectinfo/gasljforce.html:14
@@ -304,11 +305,11 @@ msgid ""
 "\t</ul>"
 msgstr ""
 "<ul>\n"
-"        <li><b>dziļums:</b> minimālā Lennarda—Džonsa potenciāla vērtība</"
+"        <li><b>dziļums:</b> Lenarda-Džonsa potenciāla bedres minimālā "
+"vērtība</li>\n"
+"        <li><b>rmin:</b> attālums no sākumpunkta līdz potenciāla minimumam</"
 "li>\n"
-"        <li><b>rmin:</b> attālums no izcelsmes līdz potenciāla minimumam</"
-"li>\n"
-"        <li><b>nogriešana:</b> attēlums, kurā Lennarda—Džonsa (LDž) "
+"        <li><b>nogriešana:</b> attālums, kurā Lenarda-Džonsa (LDž) "
 "potenciāls parasti tiek nogriezts, lai samazinātu veicamo aprēķinu daudzumu</"
 "li>\n"
 "\t</ul>"
@@ -338,7 +339,7 @@ msgid ""
 "name and four parameters:"
 msgstr ""
 "<a href=\"objinfo:Gas\">Gāzes</a> daļiņa simulē vienu daļiņu gāzes sistēmā. "
-"Katrai daļiņai programma izseko atsevišķi un katrai ir unikāls nosaukums un "
+"Katru daļiņu programma izseko atsevišķi un katrai ir unikāls nosaukums un "
 "četri parametri:"
 
 #: objectinfo/gasparticle.html:15
@@ -369,7 +370,7 @@ msgstr ""
 #, kde-format
 msgctxt "gravitationforce.html:title"
 msgid "Gravitation Force"
-msgstr "Gravitācija"
+msgstr "Gravitācijas spēks"
 
 #: objectinfo/gravitationforce.html:9
 #, kde-format
@@ -395,8 +396,9 @@ msgid ""
 "is proportional to the product of the masses of the bodies and inversely "
 "proportional to square of the distance between them.</li>"
 msgstr ""
-"<li>visi ķermeņi savstarpēji pievelkas ar spēku, kas proporcionāls ķermeņu "
-"masām un apgriezti proporcionāls to savstarpējā attāluma kvadrātam</li>"
+"<li>Katrs ķermenis Visumā pievelk katru citu ķermeni ar spēku, kas ir "
+"proporcionāls ķermeņu masu reizinājumam un apgriezti proporcionāls to "
+"savstarpējā attāluma kvadrātam.</li>"
 
 #: objectinfo/gravitationforce.html:12
 #, kde-format
@@ -411,8 +413,8 @@ msgid ""
 "<li>In general relativity gravitation is explained on the basis of curvature "
 "of space-time.</li>"
 msgstr ""
-"<li>Vispārīgā relativitāte gravitāciju skaidro, pamatojoties un laiktelpas "
-"izliekumu.</li>"
+"<li>Vispārīgā relativitātes teorija gravitāciju skaidro, pamatojoties uz "
+"laiktelpas izliekumu.</li>"
 
 #: objectinfo/gravitationforce.html:14
 #, kde-format
@@ -501,7 +503,7 @@ msgid ""
 "\t</ul>"
 msgstr ""
 "<ul>\n"
-"\t\t<li><b>pozīcija:</b> daļiņas X/Y pozīcija relatīvu pret <a href="
+"\t\t<li><b>pozīcija:</b> daļiņas X/Y pozīcija relatīvi pret <a href="
 "\"objinfo:World\">pasaules</a> centru.</li>\n"
 "\t\t<li><b>ātrums:</b> daļiņas ātrums. Mērvienība: metri sekundē.</li>\n"
 "\t\t<li><b>spēks:</b> spēks, ar kādu daļiņa kustas.</li>\n"
@@ -587,9 +589,9 @@ msgstr ""
 "ārējs spēka moments.</li>\n"
 "\t\t<li><b>kinētiskā enerģija:</b> darbs, kas nepieciešams, lai paātrinātu "
 "ķermeni ar noteiktu masu no miera stāvokļa līdz pašreizējam ātrumam.</li>\n"
-"\t\t<li><b>virsotnes:</b> saraksts poligona ar virsotnēm (stūriem), kas "
-"nosaka poligona izmēru un formu. Katras virsotnes koordinātes ir relatīvas "
-"pret poligona masas centru.</li>\n"
+"\t\t<li><b>virsotnes:</b> poligona virsotņu (stūru) saraksts, kas nosaka "
+"poligona izmēru un formu. Katras virsotnes koordinātes ir relatīvas pret "
+"poligona masas centru.</li>\n"
 "\t</ul>"
 
 #: objectinfo/softbody.html:6
@@ -650,7 +652,7 @@ msgid ""
 "\t</ul>"
 msgstr ""
 "<ul>\n"
-"\t\t<li><b>miera stāvokļa garums:</b> ir atsperes garums, kas tā nav "
+"\t\t<li><b>miera stāvokļa garums:</b> ir atsperes garums, kad tā nav "
 "saspiesta vai izstiepta.</li>\n"
 "\t\t<li><b>garums:</b> atsperes sākotnējais garums</li>\n"
 "\t\t<li><b>stingrība:</b> atsperes pretestības pret saspiešanu un "
@@ -684,7 +686,8 @@ msgid ""
 "Weight is a vector quantity. It is often denoted by W and given by the "
 "relation W = mg."
 msgstr ""
-"Svars ir vektoru daudzums. To bieži apzīmē ar P un apraksta attiecība P = mg."
+"Svars ir vektoriāls lielums. To bieži apzīmē ar P un apraksta attiecība P = "
+"mg."
 
 #: objectinfo/weightforce.html:12
 #, kde-format

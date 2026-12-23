@@ -7,13 +7,14 @@
 # Maris Nartiss <maris.kde@gmail.com>, 2008.
 # Einars Sprugis <einars8@gmail.com>, 2012.
 # SPDX-FileCopyrightText: 2025 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: step\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2016-06-22 08:50+0000\n"
-"PO-Revision-Date: 2025-04-01 19:22+0300\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-20 12:23+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -47,7 +48,7 @@ msgstr "Atļautā absolūtā pielaide"
 #: collisionsolver.cc:20 solver.cc:16
 msgctxt "PropertyName|"
 msgid "toleranceAbs"
-msgstr "PielaideAbs"
+msgstr "pielaideAbs"
 
 #: collisionsolver.cc:21 solver.cc:19
 msgctxt "PropertyDescription|"
@@ -102,7 +103,7 @@ msgstr "Kulona konstante"
 #: coulombforce.cc:19
 msgctxt "ObjectClass|"
 msgid "CoulombForceErrors"
-msgstr "KulonaSpēksKļūdas"
+msgstr "KulonaSpēkaKļūdas"
 
 #: coulombforce.cc:19
 msgctxt "ObjectDescription|"
@@ -177,7 +178,7 @@ msgstr "GāzesLDžSpēks"
 #: gas.cc:17
 msgctxt "ObjectDescription|"
 msgid "Lennard-Jones force"
-msgstr "Lennarda—Džonsa spēks"
+msgstr "Lenarda-Džonsa spēks"
 
 #: gas.cc:19
 msgctxt "PropertyDescription|"
@@ -236,7 +237,7 @@ msgstr "GāzesLDžSpēkaKļūdas"
 #: gas.cc:23
 msgctxt "ObjectDescription|"
 msgid "Errors class for GasLJForce"
-msgstr "Kļūdu klase GāzesLDžSpēkaKļūdai"
+msgstr "Kļūdu klase GāzesLDžSpēkam"
 
 #: gas.cc:25
 msgctxt "PropertyName|"
@@ -266,7 +267,7 @@ msgstr "Gāze"
 #: gas.cc:32
 msgctxt "ObjectDescription|"
 msgid "Particle gas"
-msgstr "Gāzes daļiņa"
+msgstr "Daļiņu gāze"
 
 #: gas.cc:33
 msgctxt "PropertyName|"
@@ -291,7 +292,7 @@ msgstr "Mērtrauka izmērs"
 #: gas.cc:37
 msgctxt "PropertyName|"
 msgid "rectVolume"
-msgstr "MērtrTilpums"
+msgstr "mērtraukaTilpums"
 
 #: gas.cc:37
 msgctxt "Units|"
@@ -316,7 +317,7 @@ msgstr "Traukā esošo daļiņu skaits"
 #: gas.cc:41
 msgctxt "PropertyName|"
 msgid "rectConcentration"
-msgstr "TraukaKoncentrācija"
+msgstr "traukaKoncentrācija"
 
 #: gas.cc:41
 msgctxt "Units|"
@@ -413,7 +414,7 @@ msgstr "Traukā esošo daļiņu kopējā masa"
 #: gas.cc:57
 msgctxt "ObjectClass|"
 msgid "GasErrors"
-msgstr "GāzeKļūdas"
+msgstr "GāzesKļūdas"
 
 #: gas.cc:57
 msgctxt "ObjectDescription|"
@@ -508,7 +509,7 @@ msgstr "Gravitācijas konstante"
 #: gravitation.cc:20
 msgctxt "ObjectClass|"
 msgid "GravitationForceErrors"
-msgstr "GravitācijasSpēksKļūdas"
+msgstr "GravitācijasSpēkaKļūdas"
 
 #: gravitation.cc:20
 msgctxt "ObjectDescription|"
@@ -554,7 +555,7 @@ msgstr "m/s²"
 #: gravitation.cc:30
 msgctxt "ObjectClass|"
 msgid "WeightForceErrors"
-msgstr "SmagumaSpēksKļūdas"
+msgstr "SmagumaSpēkaKļūdas"
 
 #: gravitation.cc:30
 msgctxt "ObjectDescription|"
@@ -609,7 +610,7 @@ msgstr "GslRK2Risinātājs"
 #: gslsolver.cc:26
 msgctxt "ObjectDescription|"
 msgid "Runge-Kutta second-order solver from GSL library"
-msgstr "Runges—Kutas otrās kārtas risinātājs no GSL bibliotēkas"
+msgstr "Runges-Kutas otrās kārtas risinātājs no GSL bibliotēkas"
 
 #: gslsolver.cc:28
 msgctxt "ObjectClass|"
@@ -619,7 +620,7 @@ msgstr "GslAdaptīvaisRK2Risinātājs"
 #: gslsolver.cc:28
 msgctxt "ObjectDescription|"
 msgid "Adaptive Runge-Kutta second-order solver from GSL library"
-msgstr "Adaptīvais Runges—Kutas otrās kārtas risinātājs no GSL bibliotēkas"
+msgstr "Adaptīvais Runges-Kutas otrās kārtas risinātājs no GSL bibliotēkas"
 
 #: gslsolver.cc:31
 msgctxt "ObjectClass|"
@@ -629,7 +630,7 @@ msgstr "GslRK4Risinātājs"
 #: gslsolver.cc:31
 msgctxt "ObjectDescription|"
 msgid "Runge-Kutta classical fourth-order solver from GSL library"
-msgstr "Runges—Kutas klasiskais ceturtās kārtas risinātājs no GSL bibliotēkas"
+msgstr "Runges-Kutas klasiskais ceturtās kārtas risinātājs no GSL bibliotēkas"
 
 #: gslsolver.cc:33
 msgctxt "ObjectClass|"
@@ -640,7 +641,7 @@ msgstr "GslAdaptīvaisRK4Risinātājs"
 msgctxt "ObjectDescription|"
 msgid "Adaptive Runge-Kutta classical fourth-order solver from GSL library"
 msgstr ""
-"Adaptīvais Runges—Kutas klasiskais ceturtās kārtas risinātājs no GSL "
+"Adaptīvais Runges-Kutas klasiskais ceturtās kārtas risinātājs no GSL "
 "bibliotēkas"
 
 #: gslsolver.cc:36
@@ -651,7 +652,7 @@ msgstr "GslRKF45Risinātājs"
 #: gslsolver.cc:36
 msgctxt "ObjectDescription|"
 msgid "Runge-Kutta-Fehlberg (4,5) solver from GSL library"
-msgstr "Runges—Kutas—Fēlberga (4,5) risinātājs no GSL bibliotēkas"
+msgstr "Runges-Kutas-Fēlberga (4,5) risinātājs no GSL bibliotēkas"
 
 #: gslsolver.cc:38
 msgctxt "ObjectClass|"
@@ -661,7 +662,7 @@ msgstr "GslAdaptīvaisRKF45Risinātājs"
 #: gslsolver.cc:38
 msgctxt "ObjectDescription|"
 msgid "Adaptive Runge-Kutta-Fehlberg (4,5) solver from GSL library"
-msgstr "Adaptīvais Runges—Kutas—Fēlberga (4,5) risinātājs no GSL bibliotēkas"
+msgstr "Adaptīvais Runges-Kutas-Fēlberga (4,5) risinātājs no GSL bibliotēkas"
 
 #: gslsolver.cc:41
 msgctxt "ObjectClass|"
@@ -671,7 +672,7 @@ msgstr "GslRKCKRisinātājs"
 #: gslsolver.cc:41
 msgctxt "ObjectDescription|"
 msgid "Runge-Kutta Cash-Karp (4,5) solver from GSL library"
-msgstr "Runges—Kutas Keša—Karpa (4,5) risinātājs no GSL bibliotēkas"
+msgstr "Runges-Kutas Keša-Karpa (4,5) risinātājs no GSL bibliotēkas"
 
 #: gslsolver.cc:43
 msgctxt "ObjectClass|"
@@ -681,7 +682,7 @@ msgstr "GslAdaptīvaisRKCKRisinātājs"
 #: gslsolver.cc:43
 msgctxt "ObjectDescription|"
 msgid "Adaptive Runge-Kutta Cash-Karp (4,5) solver from GSL library"
-msgstr "Adaptīvais Runges—Kutas Keša—Karpa (4,5) risinātājs no GSL bibliotēkas"
+msgstr "Adaptīvais Runges-Kutas Keša-Karpa (4,5) risinātājs no GSL bibliotēkas"
 
 #: gslsolver.cc:46
 msgctxt "ObjectClass|"
@@ -691,7 +692,7 @@ msgstr "GslRK8PDRisinātājs"
 #: gslsolver.cc:46
 msgctxt "ObjectDescription|"
 msgid "Runge-Kutta Prince-Dormand (8,9) solver from GSL library"
-msgstr "Runges—Kutas Princa—Dormanda (8,9) risinātājs no GSL bibliotēkas"
+msgstr "Runges-Kutas Princa-Dormanda (8,9) risinātājs no GSL bibliotēkas"
 
 #: gslsolver.cc:48
 msgctxt "ObjectClass|"
@@ -702,7 +703,7 @@ msgstr "GslAdaptīvaisRK8PDRisinātājs"
 msgctxt "ObjectDescription|"
 msgid "Adaptive Runge-Kutta Prince-Dormand (8,9) solver from GSL library"
 msgstr ""
-"Adaptīvais Runges—Kutas Princa—Dormanda (8,9) risinātājs no GSL bibliotēkas"
+"Adaptīvais Runges-Kutas Princa-Dormanda (8,9) risinātājs no GSL bibliotēkas"
 
 #: gslsolver.cc:51
 msgctxt "ObjectClass|"
@@ -712,7 +713,7 @@ msgstr "GslRK2IMPRisinātājs"
 #: gslsolver.cc:51
 msgctxt "ObjectDescription|"
 msgid "Runge-Kutta implicit second-order solver from GSL library"
-msgstr "Runges—Kutas netiešais otrās kārtas risinātājs no GSL bibliotēkas"
+msgstr "Runges-Kutas netiešais otrās kārtas risinātājs no GSL bibliotēkas"
 
 #: gslsolver.cc:53
 msgctxt "ObjectClass|"
@@ -723,7 +724,7 @@ msgstr "GslAdaptīvaisRK2IMPRisinātājs"
 msgctxt "ObjectDescription|"
 msgid "Adaptive Runge-Kutta implicit second-order solver from GSL library"
 msgstr ""
-"Adaptīvais Runges—Kutas netiešais otrās kārtas risinātājs no GSL bibliotēkas"
+"Adaptīvais Runges-Kutas netiešais otrās kārtas risinātājs no GSL bibliotēkas"
 
 #: gslsolver.cc:56
 msgctxt "ObjectClass|"
@@ -733,7 +734,7 @@ msgstr "GslRK4IMPRisinātājs"
 #: gslsolver.cc:56
 msgctxt "ObjectDescription|"
 msgid "Runge-Kutta implicit fourth-order solver from GSL library"
-msgstr "Runges—Kutas netiešais ceturtās kārtas risinātājs no GSL bibliotēkas"
+msgstr "Runges-Kutas netiešais ceturtās kārtas risinātājs no GSL bibliotēkas"
 
 #: gslsolver.cc:58
 msgctxt "ObjectClass|"
@@ -744,7 +745,7 @@ msgstr "GslAdaptīvaisRK4IMPRisinātājs"
 msgctxt "ObjectDescription|"
 msgid "Adaptive Runge-Kutta implicit fourth-order solver from GSL library"
 msgstr ""
-"Adaptīvais Runges—Kutas netiešais ceturtās kārtas risinātājs no GSL "
+"Adaptīvais Runges-Kutas netiešais ceturtās kārtas risinātājs no GSL "
 "bibliotēkas"
 
 #: item.cc:15
@@ -956,7 +957,7 @@ msgstr "LineāraisMotors"
 #: motor.cc:16
 msgctxt "ObjectDescription|"
 msgid "Linear motor: applies a constant force to a given position of the body"
-msgstr "Lineārais motors: norādītajai ķermeņa vietai pielieto konstantu spēku"
+msgstr "Lineārais motors: norādītajai ķermeņa vietai pieliek konstantu spēku"
 
 #: motor.cc:19 motor.cc:26
 msgctxt "PropertyDescription|"
@@ -982,12 +983,12 @@ msgstr "N"
 #: motor.cc:21
 msgctxt "PropertyDescription|"
 msgid "Rotate the force vector in sync with body rotation"
-msgstr "Spēka, kas darbojas uz ķermeni, vērtība"
+msgstr "Pagriezt spēka vektoru sinhroni ar ķermeņa rotāciju"
 
 #: motor.cc:21
 msgctxt "PropertyName|"
 msgid "rigidlyFixed"
-msgstr "nekustīgumsFiksēts"
+msgstr "stingriFiksēts"
 
 #: motor.cc:23
 msgctxt "ObjectClass|"
@@ -997,7 +998,7 @@ msgstr "ApļveidaMotors"
 #: motor.cc:23
 msgctxt "ObjectDescription|"
 msgid "Circular motor: applies a constant torque to the body"
-msgstr "Apļveida motors: ķermenim pielieto konstantu griezes momentu"
+msgstr "Apļveida motors: ķermenim pieliek konstantu griezes momentu"
 
 #: motor.cc:27
 msgctxt "PropertyDescription|"
@@ -1127,7 +1128,7 @@ msgstr "kinētiskāEnerģija"
 #: particle.cc:28
 msgctxt "ObjectClass|"
 msgid "ParticleErrors"
-msgstr "DaļiņaKļūdas"
+msgstr "DaļiņasKļūdas"
 
 #: particle.cc:28
 msgctxt "ObjectDescription|"
@@ -1232,7 +1233,7 @@ msgstr "C"
 #: particle.cc:47
 msgctxt "ObjectClass|"
 msgid "ChargedParticleErrors"
-msgstr "LādētaDaļiņaKļūdas"
+msgstr "LādētasDaļiņasKļūdas"
 
 #: particle.cc:47
 msgctxt "ObjectDescription|"
@@ -1252,7 +1253,7 @@ msgstr "lādiņa dispersija"
 #: rigidbody.cc:15
 msgctxt "ObjectClass|"
 msgid "RigidBody"
-msgstr "NekustīgsĶermenis"
+msgstr "CietsĶermenis"
 
 #: rigidbody.cc:15
 msgctxt "ObjectDescription|"
@@ -1322,7 +1323,7 @@ msgstr "Griezes moments, kas iedarbojas uz ķermeni"
 #: rigidbody.cc:28 softbody.cc:37
 msgctxt "PropertyName|"
 msgid "torque"
-msgstr "griezes moments"
+msgstr "griezesMoments"
 
 #: rigidbody.cc:30 softbody.cc:38
 msgctxt "PropertyDescription|"
@@ -1362,12 +1363,12 @@ msgstr "kg m² rad/sek."
 #: rigidbody.cc:40
 msgctxt "ObjectClass|"
 msgid "RigidBodyErrors"
-msgstr "NekustīgsĶermenisKļūdas"
+msgstr "CietaĶermeņaKļūdas"
 
 #: rigidbody.cc:40
 msgctxt "ObjectDescription|"
 msgid "Errors class for RigidBody"
-msgstr "Kļūdu klase NekustīgamĶermenim"
+msgstr "Kļūdu klase CietamĶermenim"
 
 #: rigidbody.cc:43
 msgctxt "PropertyName|"
@@ -1387,7 +1388,7 @@ msgstr "leņķiskāĀtrumaDispersija"
 #: rigidbody.cc:49
 msgctxt "PropertyDescription|"
 msgid "angularVelocity variance"
-msgstr "leņķiskāĀtruma dispersija"
+msgstr "leņķiskā ātruma dispersija"
 
 #: rigidbody.cc:53
 msgctxt "PropertyName|"
@@ -1397,7 +1398,7 @@ msgstr "leņķiskāPaātrinājumaDispersija"
 #: rigidbody.cc:54
 msgctxt "PropertyDescription|"
 msgid "angularAcceleration variance"
-msgstr "leņķiskāPaātrinājuma dispersija"
+msgstr "leņķiskā paātrinājuma dispersija"
 
 #: rigidbody.cc:57
 msgctxt "PropertyDescription|"
@@ -1437,7 +1438,7 @@ msgstr "Disks"
 #: rigidbody.cc:71
 msgctxt "ObjectDescription|"
 msgid "Rigid disk"
-msgstr "Nekustīgs disks"
+msgstr "Ciets disks"
 
 #: rigidbody.cc:72
 msgctxt "PropertyDescription|"
@@ -1467,7 +1468,7 @@ msgstr "Kaste"
 #: rigidbody.cc:76
 msgctxt "ObjectDescription|"
 msgid "Rigid box"
-msgstr "Nekustīga kaste"
+msgstr "Cieta kaste"
 
 #: rigidbody.cc:77
 msgctxt "PropertyDescription|"
@@ -1487,7 +1488,7 @@ msgstr "Daudzstūris"
 #: rigidbody.cc:79
 msgctxt "ObjectDescription|"
 msgid "Rigid polygon body"
-msgstr "Nekustīgs daudzstūrains ķermenis"
+msgstr "Ciets daudzstūrains ķermenis"
 
 #: rigidbody.cc:80
 msgctxt "PropertyDescription|"
@@ -1597,12 +1598,12 @@ msgstr "s"
 #: solver.cc:17
 msgctxt "PropertyDescription|"
 msgid "Allowed relative tolerance"
-msgstr "Atļautā relatīvā noturība"
+msgstr "Atļautā relatīvā pielaide"
 
 #: solver.cc:17
 msgctxt "PropertyName|"
 msgid "toleranceRel"
-msgstr "relNoturība"
+msgstr "pielaideRel"
 
 #: solver.cc:18
 msgctxt "PropertyDescription|"
@@ -1757,7 +1758,7 @@ msgstr "Lokālās 2. pozīcijas dispersija"
 #: spring.cc:47
 msgctxt "PropertyName|"
 msgid "position1Variance"
-msgstr "2.pozīcijasDispersija"
+msgstr "1.pozīcijasDispersija"
 
 #: spring.cc:48
 msgctxt "PropertyDescription|"
@@ -1782,12 +1783,12 @@ msgstr "Atsperes sprieguma spēka dispersija"
 #: tool.cc:14
 msgctxt "ObjectClass|"
 msgid "NoteImage"
-msgstr "PiezīmeAttēls"
+msgstr "PiezīmesAttēls"
 
 #: tool.cc:14
 msgctxt "ObjectDescription|"
 msgid "NoteImage: an image embedded in Note"
-msgstr "PiezīmeAttēls: piezīmē iegults attēls"
+msgstr "PiezīmesAttēls: piezīmē iegults attēls"
 
 #: tool.cc:16
 msgctxt "PropertyDescription|"
@@ -1802,12 +1803,12 @@ msgstr "attēls"
 #: tool.cc:19
 msgctxt "ObjectClass|"
 msgid "NoteFormula"
-msgstr "PiezīmeFormula"
+msgstr "PiezīmesFormula"
 
 #: tool.cc:19
 msgctxt "ObjectDescription|"
 msgid "NoteFormula: a formula embedded in Note"
-msgstr "PiezīmeFormula: piezīmē iegulta formula"
+msgstr "PiezīmesFormula: piezīmē iegulta formula"
 
 #: tool.cc:21
 msgctxt "PropertyDescription|"
@@ -1892,7 +1893,7 @@ msgstr "īpašībaX"
 #: tool.cc:37
 msgctxt "PropertyDescription|"
 msgid "X axis: vector index"
-msgstr "X ass: vektoru indekss"
+msgstr "X ass: vektora indekss"
 
 #: tool.cc:37
 msgctxt "PropertyName|"
@@ -1922,7 +1923,7 @@ msgstr "īpašībaY"
 #: tool.cc:40
 msgctxt "PropertyDescription|"
 msgid "Y axis: vector index"
-msgstr "Y ass: vektoru indekss"
+msgstr "Y ass: vektora indekss"
 
 #: tool.cc:40
 msgctxt "PropertyName|"
@@ -1947,7 +1948,7 @@ msgstr "Autom. ierobežojumi pa Y asi"
 #: tool.cc:42
 msgctxt "PropertyName|"
 msgid "autoLimitsY"
-msgstr "autoIerobežojumiY"
+msgstr "automIerobežojumiY"
 
 #: tool.cc:43
 msgctxt "PropertyDescription|"
@@ -2022,7 +2023,7 @@ msgstr "Vienības pa X asi"
 #: tool.cc:50
 msgctxt "PropertyName|"
 msgid "unitsY"
-msgstr "vienībasY"
+msgstr "mērvienībasY"
 
 #: tool.cc:50
 msgctxt "PropertyName|"
@@ -2037,17 +2038,17 @@ msgstr "Mērītājs"
 #: tool.cc:53
 msgctxt "ObjectDescription|"
 msgid "Meter: displays any property on the scene"
-msgstr "Mērītājs: parāda jebkuru īpašību skatā"
+msgstr "Mērītājs: parāda jebkuru īpašību ainā"
 
 #: tool.cc:55
 msgctxt "PropertyDescription|"
 msgid "Meter position on the scene"
-msgstr "Mērīt stāvokli skatā"
+msgstr "Mērītāja novietojums ainā"
 
 #: tool.cc:56
 msgctxt "PropertyDescription|"
 msgid "Meter size on the scene"
-msgstr "Mērīt izmēru skatā"
+msgstr "Mērītāja izmērs ainā"
 
 #: tool.cc:57
 msgctxt "PropertyDescription|"
@@ -2072,7 +2073,7 @@ msgstr "īpašība"
 #: tool.cc:59 tool.cc:71
 msgctxt "PropertyDescription|"
 msgid "Vector index"
-msgstr "Vektoru indekss"
+msgstr "Vektora indekss"
 
 #: tool.cc:59 tool.cc:71
 msgctxt "PropertyName|"
@@ -2112,22 +2113,22 @@ msgstr "mērvienības"
 #: tool.cc:65
 msgctxt "ObjectClass|"
 msgid "Controller"
-msgstr "Kontrolieris"
+msgstr "Kontrolleris"
 
 #: tool.cc:65
 msgctxt "ObjectDescription|"
 msgid "Controller: allows to easily control any property"
-msgstr "Kontrolieris: ļauj viegli kontrolēt jebkuru īpašību"
+msgstr "Kontrolleris: ļauj viegli kontrolēt jebkuru īpašību"
 
 #: tool.cc:67
 msgctxt "PropertyDescription|"
 msgid "Controller position on the scene"
-msgstr "Kontroliera stāvoklis ainā"
+msgstr "Kontrollera stāvoklis ainā"
 
 #: tool.cc:68
 msgctxt "PropertyDescription|"
 msgid "Controller size on the scene"
-msgstr "Kontroliera izmērs ainā"
+msgstr "Kontrollera izmērs ainā"
 
 #: tool.cc:69
 msgctxt "PropertyDescription|"
@@ -2187,17 +2188,17 @@ msgstr "Kontrolētās īpašības vienības"
 #: tool.cc:83
 msgctxt "ObjectClass|"
 msgid "Tracer"
-msgstr "Trasētājs"
+msgstr "Izsekotājs"
 
 #: tool.cc:83
 msgctxt "ObjectDescription|"
 msgid "Tracer: traces trajectory of a point on a body"
-msgstr "Trasētājs: trasē punkta trajektoriju uz ķermeņa"
+msgstr "Izsekotājs: izseko punkta trajektoriju uz ķermeņa"
 
 #: tool.cc:85
 msgctxt "PropertyDescription|"
 msgid "Traced body"
-msgstr "Trasēts ķermenis"
+msgstr "Izsekotais ķermenis"
 
 #: tool.cc:87
 msgctxt "PropertyDescription|"
@@ -2237,7 +2238,7 @@ msgstr "laiks"
 #: world.cc:24
 msgctxt "PropertyDescription|"
 msgid "Simulation speed scale"
-msgstr "Simulācija ātruma mērogs"
+msgstr "Simulācijas ātruma mērogs"
 
 #: world.cc:24
 msgctxt "PropertyName|"
@@ -2293,7 +2294,7 @@ msgstr "%1 ir nepareiza ID atribūta vērtība"
 #, qt-format
 msgctxt "QObject|"
 msgid "Non-unique ID attribute value for %1"
-msgstr "%1 ir ne unikāla ID atribūta vērtība"
+msgstr "%1 ir neunikāla ID atribūta vērtība"
 
 #: xmlfile.cc:347 xmlfile.cc:361
 #, qt-format

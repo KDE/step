@@ -7,13 +7,14 @@
 # Maris Nartiss <maris.kde@gmail.com>, 2008.
 # Viesturs Zariņš <viesturs.zarins@mii.lu.lv>, 2009.
 # SPDX-FileCopyrightText: 2025 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: step\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:49+0000\n"
-"PO-Revision-Date: 2025-04-01 19:20+0300\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-20 12:23+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -302,7 +303,7 @@ msgstr "(1,1)"
 #: step/create_softbody_items.ui:71
 #, kde-format
 msgid "Body mass:"
-msgstr "Masa:"
+msgstr "Ķermeņa masa:"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: step/create_softbody_items.ui:88
@@ -320,7 +321,7 @@ msgstr "15"
 #: step/create_softbody_items.ui:105
 #, kde-format
 msgid "Body damping:"
-msgstr "Ķermeņa mīkstums:"
+msgstr "Ķermeņa slāpēšana:"
 
 #. i18n: ectx: property (text), widget (QLineEdit, lineEditBodyDamping)
 #: step/create_softbody_items.ui:112
@@ -332,7 +333,7 @@ msgstr "0,3"
 #: step/create_softbody_items.ui:122
 #, kde-format
 msgid "Body split counts:"
-msgstr "Ķermeņa sašķelšanu skaiti:"
+msgstr "Ķermeņa sadalījumu skaits:"
 
 #. i18n: ectx: property (text), widget (QLineEdit, lineEditSplit)
 #: step/create_softbody_items.ui:129
@@ -396,7 +397,7 @@ msgid ""
 "You are trying to create a very large number of particles. This will make "
 "simulation very slow. Do you want to continue?"
 msgstr ""
-"Jūs mēģināt simulēt ļoti lielu daļiņu daudzumu. Tas padarīs simulāciju ļoti "
+"Jūs mēģināt izveidot ļoti lielu daļiņu skaitu. Tas padarīs simulāciju ļoti "
 "lēnu. Vai vēlaties turpināt?"
 
 #: step/gasgraphics.cc:354 step/mainwindow.cc:402
@@ -427,7 +428,7 @@ msgstr "Uz priekšu"
 #: step/infobrowser.cc:50
 #, kde-format
 msgid "Sync selection"
-msgstr "Sinhronizēt izvēlētos"
+msgstr "Sinhronizēt atlasi"
 
 #: step/infobrowser.cc:52
 #, kde-format
@@ -464,8 +465,8 @@ msgstr "Nav pieejama „%1“ dokumentācija. "
 msgid ""
 "You can help <a href=\"https://edu.kde.org/step\">Step</a> by writing it!"
 msgstr ""
-"Varat palīdzēt „<a href=\"http://edu.kde.org/step\">Step</a>“ izstrādē un to "
-"uzrakstīt!"
+"Varat palīdzēt <a href=\"https://edu.kde.org/step\">Step</a>, uzrakstot šo "
+"dokumentāciju!"
 
 #: step/itempalette.cc:177
 #, kde-format
@@ -480,7 +481,7 @@ msgstr "Rādītājs"
 #: step/itempalette.cc:197
 #, kde-format
 msgid "Selection pointer"
-msgstr "Iezīmēšanas rādītājs"
+msgstr "Atlases rādītājs"
 
 #: step/itempalette.cc:220
 #, kde-format
@@ -500,7 +501,7 @@ msgstr "neizdevās palaist „%1“"
 #: step/latexformula.cc:40
 #, kde-format
 msgid "error running %1"
-msgstr "kļūda darbinot „%1“"
+msgstr "kļūda, darbinot „%1“"
 
 #: step/latexformula.cc:44
 #, kde-format
@@ -599,7 +600,7 @@ msgstr "Lejupielā&dēt jaunus eksperimentus..."
 #: step/mainwindow.cc:167
 #, kde-format
 msgid "Redo"
-msgstr "Atatsaukt"
+msgstr "Atkārtot"
 
 #: step/mainwindow.cc:167
 #, kde-format
@@ -750,7 +751,8 @@ msgid ""
 "resolved automatically.\n"
 "Please move colliding objects apart and try again."
 msgstr ""
-"Šo soli neizdodas pabeigt, jo nav automātiski atrisināmu sadursmju.\n"
+"Šo soli neizdodas pabeigt, jo ir sadursmes, kuras nevar atrisināt "
+"automātiski.\n"
 "Pārvieto objektus, kas saduras, tālāk vienu no otra un mēģini vēlreiz."
 
 #: step/mainwindow.cc:501
@@ -771,23 +773,23 @@ msgstr "&Atsaukt: %1"
 #: step/mainwindow.cc:540
 #, kde-format
 msgid "Re&do"
-msgstr "A&tatsaukt"
+msgstr "A&tkārtot"
 
 #: step/mainwindow.cc:541
 #, kde-format
 msgid "Re&do: %1"
-msgstr "A&tatsaukt: %1"
+msgstr "A&tkārtot: %1"
 
 #: step/mainwindow.cc:572
 #, kde-format
 msgid "General"
-msgstr "Pamata"
+msgstr "Vispārīgi"
 
 #: step/motorgraphics.cc:100 step/motorgraphics.cc:278
 #: step/stepgraphicsitem.cc:194 step/stepgraphicsitem.cc:206
 #, kde-format
 msgid "Move %1"
-msgstr "Pārvietoja „%1“"
+msgstr "Pārvietot „%1“"
 
 #: step/polygongraphics.cc:149
 #, kde-format
@@ -815,7 +817,7 @@ msgid ""
 "bottom right corner of the %1"
 msgstr ""
 "Velc peli un atlaid peles kreiso pogu, lai\n"
-"novietotu „%1“ apakšējo kreiso stūri"
+"novietotu „%1“ apakšējo labo stūri"
 
 #: step/polygongraphics.cc:428
 #, kde-format
@@ -860,7 +862,7 @@ msgstr "Vērtība"
 #: step/propertiesbrowser.cc:518
 #, kde-format
 msgid "false"
-msgstr "aplams"
+msgstr "nepatiess"
 
 #: step/propertiesbrowser.cc:519
 #, kde-format
@@ -1025,7 +1027,7 @@ msgstr "Izlīdzināt pa &labi"
 #: step/toolgraphics.cc:396
 #, kde-format
 msgid "Align &Justify"
-msgstr "Izlīdzināt pa &visu"
+msgstr "I&zlīdzināt abpusēji"
 
 #: step/toolgraphics.cc:399
 #, kde-format
@@ -1086,7 +1088,7 @@ msgstr ""
 #, kde-format
 msgctxt "@title:window"
 msgid "LaTex Formula - Step"
-msgstr "„LaTex“ formula — „Step“"
+msgstr "„LaTeX“ formula — „Step“"
 
 #: step/toolgraphics.cc:701
 #, kde-format
@@ -1116,7 +1118,7 @@ msgstr "Īpašības nosaukums"
 #: step/toolgraphics.cc:788
 #, kde-format
 msgid "Vector index"
-msgstr "Vektoru indekss"
+msgstr "Vektora indekss"
 
 #: step/toolgraphics.cc:977 step/toolgraphics.cc:985 step/toolgraphics.cc:1478
 #, kde-format
@@ -1184,28 +1186,28 @@ msgstr "Samazināt vērtību"
 #: step/toolgraphics.cc:1452 step/toolgraphics.cc:1747
 #, kde-format
 msgid "Decrease controller %1"
-msgstr "Samazināt kontrolieri %1"
+msgstr "Samazināt kontrolleri %1"
 
 #: step/toolgraphics.cc:1461 step/toolgraphics.cc:1756
 #, kde-format
 msgid "Increase controller %1"
-msgstr "Palielināt kontrolieri %1"
+msgstr "Palielināt kontrolleri %1"
 
 #: step/toolgraphics.cc:1595
 #, kde-format
 msgid "Change controller %1"
-msgstr "Mainīt kontrolieri %1"
+msgstr "Mainīt kontrolleri %1"
 
 #: step/toolgraphics.cc:1621
 #, kde-format
 msgid "Configure Controller..."
-msgstr "Konfigurēt kontrolieri..."
+msgstr "Konfigurēt kontrolleri..."
 
 #: step/toolgraphics.cc:1639
 #, kde-format
 msgctxt "@title:window"
 msgid "Configure Controller"
-msgstr "Konfigurēt kontrolieri"
+msgstr "Konfigurēt kontrolleri"
 
 #: step/toolgraphics.cc:1900
 #, kde-format
@@ -1290,7 +1292,7 @@ msgstr "Izgrieza %1"
 #: step/worldmodel.cc:1061
 #, kde-format
 msgid "Cut several items"
-msgstr "Dzēsa vairākus objektus"
+msgstr "Izgrieza vairākus objektus"
 
 #: step/worldmodel.cc:1083
 #, kde-format
