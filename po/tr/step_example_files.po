@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: step\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-08 02:53+0000\n"
-"PO-Revision-Date: 2026-11-23 17:59+0300\n"
+"PO-Revision-Date: 2026-12-29 19:59+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 26.08.2\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #: examples/brownian.step:4 examples/doublependulum.step:4
 #: examples/fourpendula.step:4 examples/gas.step:4 examples/graph.step:4
@@ -79,7 +79,7 @@ msgstr "disk1"
 #, kde-format
 msgctxt "name"
 msgid "tracer1"
-msgstr "izci1"
+msgstr "izleyici1"
 
 #: examples/brownian.step:427 examples/doublependulum.step:66
 #: examples/eightpendula.step:203 examples/fourpendula.step:126
@@ -617,7 +617,7 @@ msgid ""
 "1.7778, 1.5625, 0.6944"
 msgstr ""
 "Lütfen yay1’in sertliğini değiştirmeye çalışın ve eğrinin\n"
-"nice değişeceğini görün: Şu değerleri deneyin:<br></br>1, 2,25, 1,7778, "
+"nasıl değişeceğini görün: Şu değerleri deneyin:<br></br>1, 2,25, 1,7778, "
 "1,5625, 0,6944"
 
 #: examples/motor.step:43 examples/motor1.step:23 tutorials/tutorial4.step:47
@@ -684,7 +684,7 @@ msgstr "SolDuvar"
 #, kde-format
 msgctxt "name"
 msgid "Body"
-msgstr "Gövde"
+msgstr "Cisim"
 
 #: examples/resonance.step:35
 #, kde-format
@@ -762,355 +762,355 @@ msgstr "Sönümleme"
 #, kde-format
 msgctxt "name"
 msgid "softBody1"
-msgstr "yumuşakGövde1"
+msgstr "yumuşakCisim1"
 
 #: examples/softbody.step:21 examples/wave.step:21
 #, kde-format
 msgctxt "name"
 msgid "softBodyParticle1"
-msgstr "yumuşakGövdeParçacığı1"
+msgstr "yumuşakCisimParçacığı1"
 
 #: examples/softbody.step:29 examples/wave.step:29
 #, kde-format
 msgctxt "name"
 msgid "softBodyParticle2"
-msgstr "yumuşakGövdeParçacığı2"
+msgstr "yumuşakCisimParçacığı2"
 
 #: examples/softbody.step:37 examples/wave.step:37
 #, kde-format
 msgctxt "name"
 msgid "softBodyParticle3"
-msgstr "yumuşakGövdeParçacığı3"
+msgstr "yumuşakCisimParçacığı3"
 
 #: examples/softbody.step:45 examples/wave.step:45
 #, kde-format
 msgctxt "name"
 msgid "softBodyParticle4"
-msgstr "yumuşakGövdeParçacığı4"
+msgstr "yumuşakCisimParçacığı4"
 
 #: examples/softbody.step:53 examples/wave.step:53
 #, kde-format
 msgctxt "name"
 msgid "softBodyParticle5"
-msgstr "yumuşakGövdeParçacığı5"
+msgstr "yumuşakCisimParçacığı5"
 
 #: examples/softbody.step:61 examples/wave.step:61
 #, kde-format
 msgctxt "name"
 msgid "softBodyParticle6"
-msgstr "yumuşakGövdeParçacığı6"
+msgstr "yumuşakCisimParçacığı6"
 
 #: examples/softbody.step:69 examples/wave.step:69
 #, kde-format
 msgctxt "name"
 msgid "softBodyParticle7"
-msgstr "yumuşakGövdeParçacığı7"
+msgstr "yumuşakCisimParçacığı7"
 
 #: examples/softbody.step:77 examples/wave.step:77
 #, kde-format
 msgctxt "name"
 msgid "softBodyParticle8"
-msgstr "yumuşakGövdeParçacığı8"
+msgstr "yumuşakCisimParçacığı8"
 
 #: examples/softbody.step:85 examples/wave.step:85
 #, kde-format
 msgctxt "name"
 msgid "softBodyParticle9"
-msgstr "yumuşakGövdeParçacığı9"
+msgstr "yumuşakCisimParçacığı9"
 
 #: examples/softbody.step:93 examples/wave.step:93
 #, kde-format
 msgctxt "name"
 msgid "softBodyParticle10"
-msgstr "yumuşakGövdeParçacığı10"
+msgstr "yumuşakCisimParçacığı10"
 
 #: examples/softbody.step:101 examples/wave.step:101
 #, kde-format
 msgctxt "name"
 msgid "softBodyParticle11"
-msgstr "yumuşakGövdeParçacığı11"
+msgstr "yumuşakCisimParçacığı11"
 
 #: examples/softbody.step:109 examples/wave.step:109
 #, kde-format
 msgctxt "name"
 msgid "softBodyParticle12"
-msgstr "yumuşakGövdeParçacığı12"
+msgstr "yumuşakCisimParçacığı12"
 
 #: examples/softbody.step:117 examples/wave.step:117
 #, kde-format
 msgctxt "name"
 msgid "softBodyParticle13"
-msgstr "yumuşakGövdeParçacığı13"
+msgstr "yumuşakCisimParçacığı13"
 
 #: examples/softbody.step:125 examples/wave.step:125
 #, kde-format
 msgctxt "name"
 msgid "softBodyParticle14"
-msgstr "yumuşakGövdeParçacığı14"
+msgstr "yumuşakCisimParçacığı14"
 
 #: examples/softbody.step:133 examples/wave.step:133
 #, kde-format
 msgctxt "name"
 msgid "softBodyParticle15"
-msgstr "yumuşakGövdeParçacığı15"
+msgstr "yumuşakCisimParçacığı15"
 
 #: examples/softbody.step:141 examples/wave.step:141
 #, kde-format
 msgctxt "name"
 msgid "softBodyParticle16"
-msgstr "yumuşakGövdeParçacığı16"
+msgstr "yumuşakCisimParçacığı16"
 
 #: examples/softbody.step:149 examples/wave.step:181
 #, kde-format
 msgctxt "name"
 msgid "softBodySpring1"
-msgstr "yumuşakGövdeYayı1"
+msgstr "yumuşakCisimYayı1"
 
 #: examples/softbody.step:161 examples/wave.step:193
 #, kde-format
 msgctxt "name"
 msgid "softBodySpring2"
-msgstr "yumuşakGövdeYayı2"
+msgstr "yumuşakCisimYayı2"
 
 #: examples/softbody.step:173 examples/wave.step:205
 #, kde-format
 msgctxt "name"
 msgid "softBodySpring3"
-msgstr "yumuşakGövdeYayı3"
+msgstr "yumuşakCisimYayı3"
 
 #: examples/softbody.step:185 examples/wave.step:217
 #, kde-format
 msgctxt "name"
 msgid "softBodySpring4"
-msgstr "yumuşakGövdeYayı4"
+msgstr "yumuşakCisimYayı4"
 
 #: examples/softbody.step:197 examples/wave.step:229
 #, kde-format
 msgctxt "name"
 msgid "softBodySpring5"
-msgstr "yumuşakGövdeYayı5"
+msgstr "yumuşakCisimYayı5"
 
 #: examples/softbody.step:209 examples/wave.step:241
 #, kde-format
 msgctxt "name"
 msgid "softBodySpring6"
-msgstr "yumuşakGövdeYayı6"
+msgstr "yumuşakCisimYayı6"
 
 #: examples/softbody.step:221 examples/wave.step:253
 #, kde-format
 msgctxt "name"
 msgid "softBodySpring7"
-msgstr "yumuşakGövdeYayı7"
+msgstr "yumuşakCisimYayı7"
 
 #: examples/softbody.step:233 examples/wave.step:265
 #, kde-format
 msgctxt "name"
 msgid "softBodySpring8"
-msgstr "yumuşakGövdeYayı8"
+msgstr "yumuşakCisimYayı8"
 
 #: examples/softbody.step:245 examples/wave.step:277
 #, kde-format
 msgctxt "name"
 msgid "softBodySpring9"
-msgstr "yumuşakGövdeYayı9"
+msgstr "yumuşakCisimYayı9"
 
 #: examples/softbody.step:257 examples/wave.step:289
 #, kde-format
 msgctxt "name"
 msgid "softBodySpring10"
-msgstr "yumuşakGövdeYayı10"
+msgstr "yumuşakCisimYayı10"
 
 #: examples/softbody.step:269 examples/wave.step:301
 #, kde-format
 msgctxt "name"
 msgid "softBodySpring11"
-msgstr "yumuşakGövdeYayı11"
+msgstr "yumuşakCisimYayı11"
 
 #: examples/softbody.step:281 examples/wave.step:313
 #, kde-format
 msgctxt "name"
 msgid "softBodySpring12"
-msgstr "yumuşakGövdeYayı12"
+msgstr "yumuşakCisimYayı12"
 
 #: examples/softbody.step:293 examples/wave.step:325
 #, kde-format
 msgctxt "name"
 msgid "softBodySpring13"
-msgstr "yumuşakGövdeYayı13"
+msgstr "yumuşakCisimYayı13"
 
 #: examples/softbody.step:305 examples/wave.step:337
 #, kde-format
 msgctxt "name"
 msgid "softBodySpring14"
-msgstr "yumuşakGövdeYayı14"
+msgstr "yumuşakCisimYayı14"
 
 #: examples/softbody.step:317 examples/wave.step:349
 #, kde-format
 msgctxt "name"
 msgid "softBodySpring15"
-msgstr "yumuşakGövdeYayı15"
+msgstr "yumuşakCisimYayı15"
 
 #: examples/softbody.step:329 examples/wave.step:361
 #, kde-format
 msgctxt "name"
 msgid "softBodySpring16"
-msgstr "yumuşakGövdeYayı16"
+msgstr "yumuşakCisimYayı16"
 
 #: examples/softbody.step:341 examples/wave.step:373
 #, kde-format
 msgctxt "name"
 msgid "softBodySpring17"
-msgstr "yumuşakGövdeYayı17"
+msgstr "yumuşakCisimYayı17"
 
 #: examples/softbody.step:353 examples/wave.step:385
 #, kde-format
 msgctxt "name"
 msgid "softBodySpring18"
-msgstr "yumuşakGövdeYayı18"
+msgstr "yumuşakCisimYayı18"
 
 #: examples/softbody.step:365 examples/wave.step:397
 #, kde-format
 msgctxt "name"
 msgid "softBodySpring19"
-msgstr "yumuşakGövdeYayı19"
+msgstr "yumuşakCisimYayı19"
 
 #: examples/softbody.step:377
 #, kde-format
 msgctxt "name"
 msgid "softBodySpring20"
-msgstr "yumuşakGövdeYayı20"
+msgstr "yumuşakCisimYayı20"
 
 #: examples/softbody.step:389
 #, kde-format
 msgctxt "name"
 msgid "softBodySpring21"
-msgstr "yumuşakGövdeYayı21"
+msgstr "yumuşakCisimYayı21"
 
 #: examples/softbody.step:401
 #, kde-format
 msgctxt "name"
 msgid "softBodySpring22"
-msgstr "yumuşakGövdeYayı22"
+msgstr "yumuşakCisimYayı22"
 
 #: examples/softbody.step:413
 #, kde-format
 msgctxt "name"
 msgid "softBodySpring23"
-msgstr "yumuşakGövdeYayı23"
+msgstr "yumuşakCisimYayı23"
 
 #: examples/softbody.step:425
 #, kde-format
 msgctxt "name"
 msgid "softBodySpring24"
-msgstr "yumuşakGövdeYayı24"
+msgstr "yumuşakCisimYayı24"
 
 #: examples/softbody.step:437
 #, kde-format
 msgctxt "name"
 msgid "softBodySpring25"
-msgstr "yumuşakGövdeYayı25"
+msgstr "yumuşakCisimYayı25"
 
 #: examples/softbody.step:449
 #, kde-format
 msgctxt "name"
 msgid "softBodySpring26"
-msgstr "yumuşakGövdeYayı26"
+msgstr "yumuşakCisimYayı26"
 
 #: examples/softbody.step:461
 #, kde-format
 msgctxt "name"
 msgid "softBodySpring27"
-msgstr "yumuşakGövdeYayı27"
+msgstr "yumuşakCisimYayı27"
 
 #: examples/softbody.step:473
 #, kde-format
 msgctxt "name"
 msgid "softBodySpring28"
-msgstr "yumuşakGövdeYayı28"
+msgstr "yumuşakCisimYayı28"
 
 #: examples/softbody.step:485
 #, kde-format
 msgctxt "name"
 msgid "softBodySpring29"
-msgstr "yumuşakGövdeYayı29"
+msgstr "yumuşakCisimYayı29"
 
 #: examples/softbody.step:497
 #, kde-format
 msgctxt "name"
 msgid "softBodySpring30"
-msgstr "yumuşakGövdeYayı30"
+msgstr "yumuşakCisimYayı30"
 
 #: examples/softbody.step:509
 #, kde-format
 msgctxt "name"
 msgid "softBodySpring31"
-msgstr "yumuşakGövdeYayı31"
+msgstr "yumuşakCisimYayı31"
 
 #: examples/softbody.step:521
 #, kde-format
 msgctxt "name"
 msgid "softBodySpring32"
-msgstr "yumuşakGövdeYayı32"
+msgstr "yumuşakCisimYayı32"
 
 #: examples/softbody.step:533
 #, kde-format
 msgctxt "name"
 msgid "softBodySpring33"
-msgstr "yumuşakGövdeYayı33"
+msgstr "yumuşakCisimYayı33"
 
 #: examples/softbody.step:545
 #, kde-format
 msgctxt "name"
 msgid "softBodySpring34"
-msgstr "yumuşakGövdeYayı34"
+msgstr "yumuşakCisimYayı34"
 
 #: examples/softbody.step:557
 #, kde-format
 msgctxt "name"
 msgid "softBodySpring35"
-msgstr "yumuşakGövdeYayı35"
+msgstr "yumuşakCisimYayı35"
 
 #: examples/softbody.step:569
 #, kde-format
 msgctxt "name"
 msgid "softBodySpring36"
-msgstr "yumuşakGövdeYayı36"
+msgstr "yumuşakCisimYayı36"
 
 #: examples/softbody.step:581
 #, kde-format
 msgctxt "name"
 msgid "softBodySpring37"
-msgstr "yumuşakGövdeYayı37"
+msgstr "yumuşakCisimYayı37"
 
 #: examples/softbody.step:593
 #, kde-format
 msgctxt "name"
 msgid "softBodySpring38"
-msgstr "yumuşakGövdeYayı38"
+msgstr "yumuşakCisimYayı38"
 
 #: examples/softbody.step:605
 #, kde-format
 msgctxt "name"
 msgid "softBodySpring39"
-msgstr "yumuşakGövdeYayı39"
+msgstr "yumuşakCisimYayı39"
 
 #: examples/softbody.step:617
 #, kde-format
 msgctxt "name"
 msgid "softBodySpring40"
-msgstr "yumuşakGövdeYayı40"
+msgstr "yumuşakCisimYayı40"
 
 #: examples/softbody.step:629
 #, kde-format
 msgctxt "name"
 msgid "softBodySpring41"
-msgstr "yumuşakGövdeYayı41"
+msgstr "yumuşakCisimYayı41"
 
 #: examples/softbody.step:641
 #, kde-format
 msgctxt "name"
 msgid "softBodySpring42"
-msgstr "yumuşakGövdeYayı42"
+msgstr "yumuşakCisimYayı42"
 
 #: examples/solar.step:4
 #, kde-format
@@ -1248,25 +1248,25 @@ msgstr "Çözücü"
 #, kde-format
 msgctxt "name"
 msgid "softBodyParticle17"
-msgstr "yumuşakGövdeParçacığı17"
+msgstr "yumuşakCisimParçacığı17"
 
 #: examples/wave.step:157
 #, kde-format
 msgctxt "name"
 msgid "softBodyParticle18"
-msgstr "yumuşakGövdeParçacığı18"
+msgstr "yumuşakCisimParçacığı18"
 
 #: examples/wave.step:165
 #, kde-format
 msgctxt "name"
 msgid "softBodyParticle19"
-msgstr "yumuşakGövdeParçacığı19"
+msgstr "yumuşakCisimParçacığı19"
 
 #: examples/wave.step:173
 #, kde-format
 msgctxt "name"
 msgid "softBodyParticle20"
-msgstr "yumuşakGövdeParçacığı20"
+msgstr "yumuşakCisimParçacığı20"
 
 #: examples/wave.step:444
 #, kde-format
@@ -1298,7 +1298,7 @@ msgstr "<span style=\" font-size:14pt; font-weight:600;\">Eğitmen 1</span>"
 #, kde-format
 msgctxt "HTML:p"
 msgid "<span style=\" font-size:12pt;\">Bodies and springs.</span>"
-msgstr "<span style=\" font-size:12pt;\">Gövdeler ve Yaylar</span>"
+msgstr "<span style=\" font-size:12pt;\">Cisimler ve Yaylar</span>"
 
 #: tutorials/tutorial1.step:46
 #, kde-format
@@ -1310,8 +1310,7 @@ msgstr "<span style=\" font-weight:600;\">Konum ve Hız</span>"
 #, kde-format
 msgctxt "HTML:p"
 msgid "- You can change position of any body simply by dragging it."
-msgstr ""
-"- Herhangi bir gövdenin konumunu, onu sürükleyerek değiştirebilirsiniz."
+msgstr "- Herhangi bir cismin konumunu, onu sürükleyerek değiştirebilirsiniz."
 
 #: tutorials/tutorial1.step:48
 #, kde-format
@@ -1334,7 +1333,7 @@ msgid ""
 "set position and velocity (as well as all other properties) for the current "
 "body."
 msgstr ""
-"- Sağdaki Özellikler paneline bir göz atın. Burada, geçerli gövde için "
+"- Sağdaki Özellikler paneline bir göz atın. Burada, geçerli cisim için "
 "konumu ve hızı (diğer tüm özelliklerin yanı sıra) sayısal olarak "
 "ayarlayabilirsiniz."
 
@@ -1384,7 +1383,7 @@ msgstr ""
 #, kde-format
 msgctxt "HTML:p"
 msgid "<span style=\" font-weight:600;\">More bodies</span>"
-msgstr "<span style=\" font-weight:600;\">Daha Fazla Gövde</span>"
+msgstr "<span style=\" font-weight:600;\">Daha Fazla Cisim</span>"
 
 #: tutorials/tutorial1.step:94
 #, kde-format
@@ -1394,7 +1393,7 @@ msgid ""
 "follow the instructions given in the information widget in the top left "
 "corner of scene"
 msgstr ""
-"- Bir gövde oluşturmak için Palet panelindeki simgesine tıklayın ve sahnenin "
+"- Bir cisim oluşturmak için Palet panelindeki simgesine tıklayın ve sahnenin "
 "sol üst köşesindeki bilgi araç takımında verilen yönergeleri izleyin."
 
 #: tutorials/tutorial1.step:95
@@ -1458,7 +1457,7 @@ msgid ""
 "- Change the stiffness of the spring by moving the slider just below the "
 "bodies. You can also change it by pressing \"Q\" and \"W\" keys!"
 msgstr ""
-"- Sürgüyü gövdelerin hemen altına hareket ettirerek yayın sertliğini "
+"- Cisimlerin hemen altındaki sürgüyü hareket ettirerek yayın sertliğini "
 "değiştirin. “Q” ve “W” düğmelerine basarak da değiştirebilirsiniz!"
 
 #: tutorials/tutorial2.step:98
@@ -1546,7 +1545,7 @@ msgstr "<span style=\" font-size:14pt; font-weight:600;\">Eğitmen 3</span>"
 #, kde-format
 msgctxt "HTML:p"
 msgid "<span style=\" font-size:12pt;\">Rigid bodies and tracers</span>"
-msgstr "<span style=\" font-size:12pt;\">Sert Gövdeler ve İzciler</span>"
+msgstr "<span style=\" font-size:12pt;\">Katı Cisimler ve İzleyiciler</span>"
 
 #: tutorials/tutorial3.step:79
 #, kde-format
@@ -1561,14 +1560,14 @@ msgid ""
 "- When the rigid body is selected you see three gray handlers on it. Using "
 "them you can change velocity, angle and angular velocity of the body."
 msgstr ""
-"- Sert gövde seçildiğinde üzerinde üç gri işleyici görürsünüz. Bunları "
-"kullanarak vücudun hızını, açısını ve açısal hızını değiştirebilirsiniz."
+"- Katı cisim seçildiğinde üzerinde üç gri işleyici görürsünüz. Bunları "
+"kullanarak cismin hızını, açısını ve açısal hızını değiştirebilirsiniz."
 
 #: tutorials/tutorial3.step:93
 #, kde-format
 msgctxt "HTML:p"
 msgid "<span style=\" font-weight:600;\">Tracer</span>"
-msgstr "<span style=\" font-weight:600;\">İzci</span>"
+msgstr "<span style=\" font-weight:600;\">İzleyici</span>"
 
 #: tutorials/tutorial3.step:94
 #, kde-format
@@ -1577,8 +1576,8 @@ msgid ""
 "- Tracer is a tool to show trajectory of a given point on a rigid body. Turn "
 "on the simulation to see it in action."
 msgstr ""
-"- İzci, katı bir nesne üzerindeki belirli bir noktanın yörüngesini gösteren "
-"bir araçtır. Eylemde görmek için benzetimi açın."
+"- İzleyici, katı bir cisim üzerindeki belirli bir noktanın yörüngesini "
+"gösteren bir araçtır. Çalışırken görmek için benzetimi açın."
 
 #: tutorials/tutorial3.step:95
 #, kde-format
@@ -1597,7 +1596,7 @@ msgid ""
 "- Attach one more tracer to the box and compare trajectories of different "
 "points."
 msgstr ""
-"- Kutuya bir izci daha iliştirin ve farklı noktaların yörüngelerini "
+"- Kutuya bir izleyici daha iliştirin ve farklı noktaların yörüngelerini "
 "karşılaştırın."
 
 #: tutorials/tutorial4.step:77
@@ -1629,7 +1628,7 @@ msgstr "<span style=\" font-weight:600;\">Doğrusal Motor</span>"
 msgctxt "HTML:p"
 msgid "- A linear motor applies a constant force to a given point on a body."
 msgstr ""
-"- Doğrusal bir motor, bir gövde üzerinde belirli bir noktaya sabit bir "
+"- Doğrusal bir motor, bir cisim üzerinde belirli bir noktaya sabit bir "
 "kuvvet uygular."
 
 #: tutorials/tutorial4.step:116
@@ -1658,7 +1657,7 @@ msgstr "<span style=\" font-weight:600;\">Dairesel Motor</span>"
 #, kde-format
 msgctxt "HTML:p"
 msgid "- A circular motor applies a constant angular momentum to a body."
-msgstr "- Dairesel bir motor, bir gövdeye sabit bir açısal momentum uygular."
+msgstr "- Dairesel bir motor, bir cisme sabit bir açısal momentum uygular."
 
 #: tutorials/tutorial4.step:133
 #, kde-format
@@ -1757,20 +1756,20 @@ msgid ""
 "<span style=\" font-weight:400;\">- Joints are objects that attach bodies to "
 "each other or to the background.</span>"
 msgstr ""
-"<span style=\" font-weight:400;\">- Eklemler, gövdeleri birbirine veya arka "
+"<span style=\" font-weight:400;\">- Eklemler, cisimleri birbirine veya arka "
 "plana iliştiren nesnelerdir.</span>"
 
 #: tutorials/tutorial5.step:116
 #, kde-format
 msgctxt "HTML:p"
 msgid "- An anchor is a joint that fixes the position of the body."
-msgstr "- Çapa, gövdenin konumunu sabitleyen bir eklemdir."
+msgstr "- Çapa, cismin konumunu sabitleyen bir eklemdir."
 
 #: tutorials/tutorial5.step:117
 #, kde-format
 msgctxt "HTML:p"
 msgid "- A pin is a joint that fixes one point of the body."
-msgstr "- Pim, gövdenin bir noktasını sabitleyen bir eklemdir."
+msgstr "- Pim, cismin bir noktasını sabitleyen bir eklemdir."
 
 #: tutorials/tutorial5.step:118
 #, kde-format

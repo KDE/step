@@ -6,13 +6,13 @@
 # Muhammet Kara <muhammetk@gmail.com>, 2009.
 # obsoleteman <tulliana@gmail.com>, 2008-2009.
 # Volkan Gezer <volkangezer@gmail.com>, 2013-2014.
-# SPDX-FileCopyrightText: 2022, 2023, 2024, 2025 Emir SARI <emir_sari@icloud.com>
+# SPDX-FileCopyrightText: 2022-2026 Emir SARI <emir_sari@icloud.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: kdeedu-kde4\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2016-06-22 08:50+0000\n"
-"PO-Revision-Date: 2025-03-12 13:05+0300\n"
+"PO-Revision-Date: 2026-12-29 20:01+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -21,17 +21,17 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 "X-Qt-Contexts: true\n"
-"X-Generator: Lokalize 25.07.70\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #: body.cc:13
 msgctxt "ObjectClass|"
 msgid "Body"
-msgstr "Gövde"
+msgstr "Cisim"
 
 #: body.cc:13
 msgctxt "ObjectDescription|"
 msgid "Body"
-msgstr "Gövde"
+msgstr "Cisim"
 
 #: collisionsolver.cc:19
 msgctxt "ObjectClass|"
@@ -790,17 +790,17 @@ msgstr "Çapa"
 #: joints.cc:14
 msgctxt "ObjectDescription|"
 msgid "Anchor: fixes position of the body"
-msgstr "Çapa: Gövdenin konumunu sabitler"
+msgstr "Çapa: Cismin konumunu sabitler"
 
 #: joints.cc:16 joints.cc:22 motor.cc:18 motor.cc:25
 msgctxt "PropertyDescription|"
 msgid "Body"
-msgstr "Gövde"
+msgstr "Cisim"
 
 #: joints.cc:16 joints.cc:22 motor.cc:18 motor.cc:25 tool.cc:85
 msgctxt "PropertyName|"
 msgid "body"
-msgstr "gövde"
+msgstr "cisim"
 
 #: joints.cc:17 tool.cc:88
 msgctxt "PropertyDescription|"
@@ -836,12 +836,12 @@ msgstr "Pim"
 #: joints.cc:20
 msgctxt "ObjectDescription|"
 msgid "Pin: fixes position of a given point on the body"
-msgstr "Pim: Gövde üzerinde verilen bir noktanın konumunu sabitler"
+msgstr "Pim: Cisim üzerinde verilen bir noktanın konumunu sabitler"
 
 #: joints.cc:23
 msgctxt "PropertyDescription|"
 msgid "Position on the body"
-msgstr "Gövde üzerindeki konumu"
+msgstr "Cisim üzerindeki konumu"
 
 #: joints.cc:23 motor.cc:19 motor.cc:26 tool.cc:86
 msgctxt "PropertyName|"
@@ -861,7 +861,7 @@ msgstr "Çubuk"
 #: joints.cc:26
 msgctxt "ObjectDescription|"
 msgid "Massless stick which can be connected to bodies"
-msgstr "Gövdelere bağlanabilen kütlesiz çubuk"
+msgstr "Cisimlere bağlanabilen kütlesiz çubuk"
 
 #: joints.cc:28
 msgctxt "PropertyDescription|"
@@ -876,22 +876,22 @@ msgstr "durağanBoy"
 #: joints.cc:29 spring.cc:22
 msgctxt "PropertyDescription|"
 msgid "Body1"
-msgstr "Gövde1"
+msgstr "Cisim1"
 
 #: joints.cc:29 spring.cc:22
 msgctxt "PropertyName|"
 msgid "body1"
-msgstr "gövde1"
+msgstr "cisim1"
 
 #: joints.cc:30 spring.cc:23
 msgctxt "PropertyDescription|"
 msgid "Body2"
-msgstr "Gövde2"
+msgstr "Cisim2"
 
 #: joints.cc:30 spring.cc:23
 msgctxt "PropertyName|"
 msgid "body2"
-msgstr "gövde2"
+msgstr "cisim2"
 
 #: joints.cc:31 spring.cc:24
 msgctxt "PropertyName|"
@@ -941,7 +941,7 @@ msgstr "İp"
 #: joints.cc:39
 msgctxt "ObjectDescription|"
 msgid "Massless rope which can be connected to bodies"
-msgstr "Gövdelere bağlanabilen kütlesiz ip"
+msgstr "Cisimlere bağlanabilen kütlesiz ip"
 
 #: motor.cc:16
 msgctxt "ObjectClass|"
@@ -951,17 +951,17 @@ msgstr "DoğrusalMotor"
 #: motor.cc:16
 msgctxt "ObjectDescription|"
 msgid "Linear motor: applies a constant force to a given position of the body"
-msgstr "Doğrusal motor: Verilen bir konumda gövdeye sabit bir kuvvet uygular"
+msgstr "Doğrusal motor: Verilen bir konumda cisme sabit bir kuvvet uygular"
 
 #: motor.cc:19 motor.cc:26
 msgctxt "PropertyDescription|"
 msgid "Position of the motor on a body"
-msgstr "Motorun gövde üzerindeki konumu"
+msgstr "Motorun cisim üzerindeki konumu"
 
 #: motor.cc:20
 msgctxt "PropertyDescription|"
 msgid "Value of the force, acting on the body"
-msgstr "Gövdeye etkiyen kuvvetin değeri"
+msgstr "Cisme etkiyen kuvvetin değeri"
 
 #: motor.cc:20
 msgctxt "PropertyName|"
@@ -977,7 +977,7 @@ msgstr "N"
 #: motor.cc:21
 msgctxt "PropertyDescription|"
 msgid "Rotate the force vector in sync with body rotation"
-msgstr "Kuvvet vektörünü gövde dönüşü ile eşzamanlı olarak döndür"
+msgstr "Kuvvet vektörünü cisim dönüşü ile eşzamanlı olarak döndür"
 
 #: motor.cc:21
 msgctxt "PropertyName|"
@@ -992,12 +992,12 @@ msgstr "DaireselMotor"
 #: motor.cc:23
 msgctxt "ObjectDescription|"
 msgid "Circular motor: applies a constant torque to the body"
-msgstr "Dairesel motor: Gövdeye sabit bir tork uygular"
+msgstr "Dairesel motor: Cisme sabit bir tork uygular"
 
 #: motor.cc:27
 msgctxt "PropertyDescription|"
 msgid "Value of the torque, acting on the body"
-msgstr "Gövdeye etkiyen torkun değeri"
+msgstr "Cisme etkiyen torkun değeri"
 
 #: motor.cc:27
 msgctxt "PropertyName|"
@@ -1247,12 +1247,12 @@ msgstr "yük sapması"
 #: rigidbody.cc:15
 msgctxt "ObjectClass|"
 msgid "RigidBody"
-msgstr "SertGövde"
+msgstr "KatıCisim"
 
 #: rigidbody.cc:15
 msgctxt "ObjectDescription|"
 msgid "Generic rigid body"
-msgstr "Genel sert gövde"
+msgstr "Genel katı cisim"
 
 #: rigidbody.cc:16 softbody.cc:24
 msgctxt "PropertyDescription|"
@@ -1272,7 +1272,7 @@ msgstr "Kütle merkezinin hızı"
 #: rigidbody.cc:20 softbody.cc:27
 msgctxt "PropertyDescription|"
 msgid "Angular velocity of the body"
-msgstr "Gövdenin açısal hızı"
+msgstr "Cismin açısal hızı"
 
 #: rigidbody.cc:20 softbody.cc:27
 msgctxt "PropertyName|"
@@ -1302,17 +1302,17 @@ msgstr "rad/sn²"
 #: rigidbody.cc:25 softbody.cc:34
 msgctxt "PropertyDescription|"
 msgid "Angular acceleration of the body"
-msgstr "Gövdenin açısal ivmesi"
+msgstr "Cismin açısal ivmesi"
 
 #: rigidbody.cc:27 softbody.cc:36
 msgctxt "PropertyDescription|"
 msgid "Force that acts upon the body"
-msgstr "Gövdeye etkiyen kuvvet"
+msgstr "Cisme etkiyen kuvvet"
 
 #: rigidbody.cc:28 softbody.cc:37
 msgctxt "PropertyDescription|"
 msgid "Torque that acts upon the body"
-msgstr "Gövdeye etkiyen tork"
+msgstr "Cisme etkiyen tork"
 
 #: rigidbody.cc:28 softbody.cc:37
 msgctxt "PropertyName|"
@@ -1322,7 +1322,7 @@ msgstr "tork"
 #: rigidbody.cc:30 softbody.cc:38
 msgctxt "PropertyDescription|"
 msgid "Total mass of the body"
-msgstr "Gövdenin toplam kütlesi"
+msgstr "Cismin toplam kütlesi"
 
 #: rigidbody.cc:31 softbody.cc:39
 msgctxt "PropertyName|"
@@ -1337,7 +1337,7 @@ msgstr "kg m²"
 #: rigidbody.cc:32 softbody.cc:40
 msgctxt "PropertyDescription|"
 msgid "Inertia \"tensor\" of the body"
-msgstr "Gövdenin eylemsizlik “tensörü”"
+msgstr "Cismin eylemsizlik “tensörü”"
 
 #: rigidbody.cc:35
 msgctxt "PropertyDescription|"
@@ -1357,12 +1357,12 @@ msgstr "kg m² rad/sn"
 #: rigidbody.cc:40
 msgctxt "ObjectClass|"
 msgid "RigidBodyErrors"
-msgstr "SertGövdeHataları"
+msgstr "KatıCisimHataları"
 
 #: rigidbody.cc:40
 msgctxt "ObjectDescription|"
 msgid "Errors class for RigidBody"
-msgstr "SertNesne için hata sınıfı"
+msgstr "KatıCisim için hata sınıfı"
 
 #: rigidbody.cc:43
 msgctxt "PropertyName|"
@@ -1432,7 +1432,7 @@ msgstr "Disk"
 #: rigidbody.cc:71
 msgctxt "ObjectDescription|"
 msgid "Rigid disk"
-msgstr "Sert disk"
+msgstr "Katı disk"
 
 #: rigidbody.cc:72
 msgctxt "PropertyDescription|"
@@ -1452,7 +1452,7 @@ msgstr "TemelÇokgen"
 #: rigidbody.cc:74
 msgctxt "ObjectDescription|"
 msgid "Base polygon body"
-msgstr "Temel çokgen gövdesi"
+msgstr "Temel çokgen cisim"
 
 #: rigidbody.cc:76
 msgctxt "ObjectClass|"
@@ -1462,7 +1462,7 @@ msgstr "Kutu"
 #: rigidbody.cc:76
 msgctxt "ObjectDescription|"
 msgid "Rigid box"
-msgstr "Sert kutu"
+msgstr "Katı kutu"
 
 #: rigidbody.cc:77
 msgctxt "PropertyDescription|"
@@ -1482,7 +1482,7 @@ msgstr "Çokgen"
 #: rigidbody.cc:79
 msgctxt "ObjectDescription|"
 msgid "Rigid polygon body"
-msgstr "Sert çokgen gövdesi"
+msgstr "Katı çokgen cisim"
 
 #: rigidbody.cc:80
 msgctxt "PropertyDescription|"
@@ -1497,32 +1497,32 @@ msgstr "köşeler (kesişme noktaları)"
 #: softbody.cc:19
 msgctxt "ObjectClass|"
 msgid "SoftBodyParticle"
-msgstr "YumuşakGövdeParçacığı"
+msgstr "YumuşakCisimParçacığı"
 
 #: softbody.cc:19
 msgctxt "ObjectDescription|"
 msgid "SoftBody particle"
-msgstr "YumuşakGövde parçacığı"
+msgstr "YumuşakCisim parçacığı"
 
 #: softbody.cc:20
 msgctxt "ObjectClass|"
 msgid "SoftBodySpring"
-msgstr "YumuşakGövdeYayı"
+msgstr "YumuşakCisimYayı"
 
 #: softbody.cc:20
 msgctxt "ObjectDescription|"
 msgid "SoftBody spring"
-msgstr "YumuşakGövde yayı"
+msgstr "YumuşakCisim yayı"
 
 #: softbody.cc:21
 msgctxt "ObjectClass|"
 msgid "SoftBody"
-msgstr "YumuşakGövde"
+msgstr "YumuşakCisim"
 
 #: softbody.cc:21
 msgctxt "ObjectDescription|"
 msgid "Deformable SoftBody"
-msgstr "Biçimi bozulabilen YumuşakGövde"
+msgstr "Biçimi bozulabilen YumuşakCisim"
 
 #: softbody.cc:22
 msgctxt "PropertyDescription|"
@@ -1542,7 +1542,7 @@ msgstr "kg m²/sn"
 #: softbody.cc:29
 msgctxt "PropertyDescription|"
 msgid "Angular momentum of the body"
-msgstr "Gövdenin açısal momentumu"
+msgstr "Cismin açısal momentumu"
 
 #: softbody.cc:41
 msgctxt "PropertyName|"
@@ -1627,7 +1627,7 @@ msgstr "Yay"
 #: spring.cc:16
 msgctxt "ObjectDescription|"
 msgid "Massless spring which can be connected to bodies"
-msgstr "Gövdelere bağlanabilen kütlesiz yay"
+msgstr "Cisimlere bağlanabilen kütlesiz yay"
 
 #: spring.cc:18
 msgctxt "PropertyDescription|"
@@ -2187,12 +2187,12 @@ msgstr "İzleyici"
 #: tool.cc:83
 msgctxt "ObjectDescription|"
 msgid "Tracer: traces trajectory of a point on a body"
-msgstr "İzleyici: Bir gövde üzerindeki noktanın çizdiği yörüngeyi izler"
+msgstr "İzleyici: Bir cisim üzerindeki noktanın çizdiği yörüngeyi izler"
 
 #: tool.cc:85
 msgctxt "PropertyDescription|"
 msgid "Traced body"
-msgstr "İzlenen gövde"
+msgstr "İzlenen cisim"
 
 #: tool.cc:87
 msgctxt "PropertyDescription|"
