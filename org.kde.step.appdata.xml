@@ -78,7 +78,7 @@
   <summary xml:lang="sk">Interaktívny fyzikálny simulátor</summary>
   <summary xml:lang="sl">Interaktivni fizikalni simulator</summary>
   <summary xml:lang="sv">Interaktiv fysiksimulator</summary>
-  <summary xml:lang="tr">Etkileşimli Fizik Öykünücüsü</summary>
+  <summary xml:lang="tr">Etkileşimli Fizik Benzeticisi</summary>
   <summary xml:lang="ug">تەسىرلىشىشچان فىزىكا تەقلىدلىگۈچ</summary>
   <summary xml:lang="uk">Інтерактивний фізичний імітатор</summary>
   <summary xml:lang="zh-CN">交互式物理模拟器</summary>
@@ -116,7 +116,7 @@
     <p xml:lang="sk">Step je interaktívny fyzikálny simulátor. Umožňuje vám objaviť fyzikálny svet cez simulácie. Funguje takto: umiestnite nejaké telesá na scénu, pridáte nejaké sily ako gravitáciu alebo pružiny, potom kliknete na Simulácia a Step vám ukáže, ako sa vaša scéna bude vyvíjať podľa zákonov fyziky. Môžete zmeniť každú vlastnosť telies/síl vo vašom experimente (aj  počas simulácie) a vidieť, ako to zmení vývoj experimentu. S programom Step sa nielen učíte, ale aj cítite, ako fyzika funguje!</p>
     <p xml:lang="sl">Step je interaktivni fizikalni simulator. Omogoča vam raziskovati svet fizike preko simulacij. Deluje pa na naslednji način: v sceno postavite nekaj teles ter dodate sile kot npr. težnost ali vzmeti. Nato kliknete na Simuliraj in Step vam pokaže, kako bi se scena odvila glede na fizikalne zakone. V poskusu lahko spremenite katerokoli lastnost teles/sil (celo med simulacijo) in si ogledate, kako bi to vplivalo na razvoj poskusa. S programom Step se ne le naučite, ampak tudi občutite kako fizikalni zakoni delujejo!</p>
     <p xml:lang="sv">Step är en interaktiv fysiksimulator. Den låter dig utforska den fysiska värden genom simuleringar. Den fungerar så här: Du placerar några kroppar i diagrammet, lägger till några krafter som gravitation eller fjädrar, och klickar därefter på Simulera så visar Step dig hur diagrammet förändras enligt fysikens lagar. Du kan ändra alla egenskaper hos kropparna och krafterna i experimentet (till och med under simuleringen) och se hur det påverkar experimentets förlopp. Med Step kan du inte bara lära dig hur fysiken fungerar, utan också få en känsla för det.</p>
-    <p xml:lang="tr">Step bir etkileşimli fizik öykünücüsüdür. Fiziksel dünyayı benzetimlerle keşfetmenize olanak verir. Şöyle çalışır: Ekrandaki bazı nesneleri seçersiniz ve yerçekimi veya yay gibi kuvvetler eklersiniz, ardından Hesapla düğmesine tıkladığınızda Step, fizik kurallarına göre ekranın nasıl dönüşeceğini gösterir. Deneyinizdeki nesnelerin/kuvvetlerin her özelliğini (benzetim sırasında bile) değiştirerek bunun sonucu nasıl değiştirdiğini görebilirsiniz. Step ile fiziği yalnızca öğrenmez onu hissedersiniz!</p>
+    <p xml:lang="tr">Step, etkileşimli bir fizik benzeticisidir. Fiziksel dünyayı benzetimlerle keşfetmenize olanak verir. Şöyle çalışır: Sahneye bazı cisimler yerleştirirsiniz ve yer çekimi veya yay gibi kuvvetler eklersiniz, ardından Benzet düğmesine tıkladığınızda Step, fizik kurallarına göre ekranın nasıl dönüşeceğini gösterir. Deneyinizdeki nesnelerin/kuvvetlerin her özelliğini (benzetim sırasında bile) değiştirerek bunun sonucu nasıl değiştirdiğini görebilirsiniz. Step ile fiziği yalnızca öğrenmez onu hissedersiniz!</p>
     <p xml:lang="uk">Step є інтерактивним імітатором фізичних процесів. Він надає вам змогу вивчати фізичні явища за допомогою їх імітації. Ось як він працює: ви розташовуєте у дослідній області деякі тіла, додаєте сили їх взаємодії (такі як гравітаційні сили та пружні сили у вигляді пружин), а потім натискаєте кнопку «Імітувати, — Step покаже як розвиватимуться події у побудованій вами системі з плином часу відповідно до законів фізики. Ви можете змінювати всі властивості тіл або сил у вашому експерименті (навіть під час імітації), щоб побачити як такі зміни впливають на перебіг експерименту. За допомогою Step ви не просто вивчите фізику, а відчуєте як працюють фізичні закони!</p>
     <p xml:lang="zh-CN">Step（步骤）是一个交互式物理模拟器。它允许您通过模拟探索物理世界。 它就像这样工作：你在现场放置一些身体，添加一些力量，如重力或泉水， 然后单击模拟和步骤向您展示您的场景将如何根据物理规律演变。 您可以更改实验中的每物体/力的属性(甚至在模拟期间)，并查看这将如何改变实验的进程。 跟着一步，你不只能学习，并且能感受到物理学如何工作！</p>
     <p xml:lang="zh-TW">Step 是一套互動式的物理模擬器。它可以讓您透過模擬探索物理的世界。它的運作方式是這樣的：您在場景中放入一些主體，加上一些力，如重力或彈力等，然後按下模擬鍵，Step 就會顯示出在您的場景中，根據物理定律產生的結果。您可以改變每個主體與力的屬性（甚至實驗中也可比改變），並看看它所造成的變化。有了 Step 您不只可以學習，更可以直接感受物理！</p>
@@ -264,7 +264,7 @@
       <li xml:lang="sk">Tuhé telesá</li>
       <li xml:lang="sl">Toga telesa</li>
       <li xml:lang="sv">Stela kroppar</li>
-      <li xml:lang="tr">Katı nesneler</li>
+      <li xml:lang="tr">Katı cisimler</li>
       <li xml:lang="uk">Тверді тіла</li>
       <li xml:lang="zh-CN">刚体</li>
       <li xml:lang="zh-TW">堅固主體</li>
@@ -621,7 +621,7 @@
       <li xml:lang="sk">Kontextové informácie pre všetky objekty, integrovaný prehliadač Wikipédia</li>
       <li xml:lang="sl">Vsebinske podrobnosti za vse predmete, vgrajen brskalnik po Wikipediji</li>
       <li xml:lang="sv">Sammanhangsberoende information för alla objekt, inbyggd Wikipedia-bläddrare</li>
-      <li xml:lang="tr">Tüm nesneler için içerik bilgileri, tümleşik Vikipedi tarayıcısı</li>
+      <li xml:lang="tr">Tüm nesneler için bağlam bilgisi, tümleşik Vikipedi tarayıcısı</li>
       <li xml:lang="uk">Контекстна інформація щодо всіх об’єктів, інтегрований переглядач вікіпедії</li>
       <li xml:lang="zh-CN">所有对象的上下文信息，集成维基百科浏览器</li>
       <li xml:lang="zh-TW">所有物件的內文資訊，整合的維基瀏覽器</li>
@@ -657,7 +657,7 @@
       <li xml:lang="sk">Kolekcia ukážkových experimentov, viac je možné stiahnuť z KNewStuff</li>
       <li xml:lang="sl">Zbirka primerov poskusov, več jih lahko prejmete z "Dobi vroče novosti"</li>
       <li xml:lang="sv">En samling exempel på experiment, och fler kan laddas ner via Hämta heta nyheter</li>
-      <li xml:lang="tr">Örnek deney koleksiyonu, bir çoğu KNewStuff ile indirilebilir</li>
+      <li xml:lang="tr">Örnek deney koleksiyonu, daha çoğu KNewStuff ile indirilebilir</li>
       <li xml:lang="uk">Збірка зразкових експериментів, додаткові експерименти можна отримати за допомогою KNewStuff</li>
       <li xml:lang="zh-CN">示例实验集合，可以通过 KNewStuff 下载更多</li>
       <li xml:lang="zh-TW">範例實驗的收藏。可以透過 KNewStuff 下載更多</li>
@@ -693,7 +693,7 @@
       <li xml:lang="sk">Integrované kurzy</li>
       <li xml:lang="sl">Vgrajeni vodniki</li>
       <li xml:lang="sv">Integrerade handledningar</li>
-      <li xml:lang="tr">Tümleşik eğitmenler</li>
+      <li xml:lang="tr">Tümleşik öğreticiler</li>
       <li xml:lang="ug">توپلاشتۇرۇلغان دەرسلىك</li>
       <li xml:lang="uk">Вбудовані підручники</li>
       <li xml:lang="zh-CN">内置教程</li>
