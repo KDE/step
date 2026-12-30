@@ -12,7 +12,7 @@ msgstr ""
 "Project-Id-Version: kdeedu-kde4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:49+0000\n"
-"PO-Revision-Date: 2026-12-03 21:03+0300\n"
+"PO-Revision-Date: 2026-12-29 20:02+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -20,7 +20,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 26.08.2\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -289,7 +289,7 @@ msgstr "Konum:"
 #: step/create_softbody_items.ui:54
 #, kde-format
 msgid "Body size:"
-msgstr "Gövde boyutu:"
+msgstr "Cisim boyutu:"
 
 #. i18n: ectx: property (text), widget (QLineEdit, lineEditSize)
 #: step/create_softbody_items.ui:61
@@ -301,7 +301,7 @@ msgstr "(1,1)"
 #: step/create_softbody_items.ui:71
 #, kde-format
 msgid "Body mass:"
-msgstr "Gövde kütlesi:"
+msgstr "Cisim kütlesi:"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: step/create_softbody_items.ui:88
@@ -319,7 +319,7 @@ msgstr "15"
 #: step/create_softbody_items.ui:105
 #, kde-format
 msgid "Body damping:"
-msgstr "Gövde yavaşlaması:"
+msgstr "Cisim yavaşlaması:"
 
 #. i18n: ectx: property (text), widget (QLineEdit, lineEditBodyDamping)
 #: step/create_softbody_items.ui:112
@@ -331,7 +331,7 @@ msgstr "0.3"
 #: step/create_softbody_items.ui:122
 #, kde-format
 msgid "Body split counts:"
-msgstr "Gövde dilim sayısı:"
+msgstr "Cisim dilim sayısı:"
 
 #. i18n: ectx: property (text), widget (QLineEdit, lineEditSplit)
 #: step/create_softbody_items.ui:129
@@ -533,7 +533,7 @@ msgstr "Step"
 #: step/main.cc:33
 #, kde-format
 msgid "Interactive physical simulator"
-msgstr "Etkileşimli fizik benzetimci"
+msgstr "Etkileşimli fizik benzeticisi"
 
 #: step/main.cc:35
 #, kde-format
@@ -890,7 +890,7 @@ msgstr "Lütfen %1 için değişkenleri girin."
 #, kde-format
 msgctxt "@title:window"
 msgid "Create Soft Body Items"
-msgstr "Yumuşak Gövde Ögeleri Oluştur"
+msgstr "Yumuşak Cisim Ögeleri Oluştur"
 
 #: step/softbodygraphics.cc:175
 #, kde-format

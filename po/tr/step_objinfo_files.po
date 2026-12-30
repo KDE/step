@@ -1,13 +1,13 @@
 # Copyright (C) 2024 This file is copyright:
 # This file is distributed under the same license as the step package.
 #
-# SPDX-FileCopyrightText: 2022, 2024, 2025 Emir SARI <emir_sari@icloud.com>
+# SPDX-FileCopyrightText: 2022, 2024-2026 Emir SARI <emir_sari@icloud.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: step\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-08 00:10+0000\n"
-"PO-Revision-Date: 2025-03-13 15:54+0300\n"
+"PO-Revision-Date: 2026-12-29 20:01+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 25.07.70\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #: objectinfo/anchor.html:6
 #, kde-format
@@ -30,7 +30,7 @@ msgid ""
 "Anchor is a joint that fixes position of the body. The body can not move "
 "when it has an anchor."
 msgstr ""
-"Çapa, gövdenin konumunu sabitleyen bir eklemdir. Bir çapası varsa gövde "
+"Çapa, cismin konumunu sabitleyen bir eklemdir. Bir çapası varsa cisim "
 "hareket edemez."
 
 #: objectinfo/box.html:6
@@ -43,7 +43,7 @@ msgstr "Kutu"
 #, kde-format
 msgctxt "box.html:p"
 msgid "A rigid box with a unique name and the following parameters:"
-msgstr "Benzersiz adlı ve aşağıdaki parametrelere iye sert bir kutu:"
+msgstr "Benzersiz adlı ve aşağıdaki parametrelere iye katı bir kutu:"
 
 #: objectinfo/box.html:21
 #, kde-format
@@ -88,7 +88,7 @@ msgstr ""
 "bir nicelik. Kütle ve hızın bir ürünü.</li>\n"
 "\t\t<li><b>açısal momentum:</b> Dış bir tork tarafından etki edilmediği "
 "sürece kutunun ne kadar dönmeyi sürdüreceğinin ölçüsü.</li>\n"
-"\t\t<li><b>devinimsel enerji:</b> Verilen bir gövdenin durgunluktan geçerli "
+"\t\t<li><b>devinimsel enerji:</b> Verilen bir cismin durgunluktan geçerli "
 "hızına ivmelenmesi için gereken iş.</li>\n"
 "\t\t<li><b>boyut:</b> Kutunun enini ve boyunu tanımlar.</li>\n"
 "\t</ul>"
@@ -189,7 +189,7 @@ msgstr "Disk"
 #, kde-format
 msgctxt "disk.html:p"
 msgid "A rigid disk with a unique name and the following parameters:"
-msgstr "Benzersiz adlı ve aşağıdaki parametrelere iye sert bir disk:"
+msgstr "Benzersiz adlı ve aşağıdaki parametrelere iye katı bir disk:"
 
 #: objectinfo/disk.html:21
 #, kde-format
@@ -234,7 +234,7 @@ msgstr ""
 "bir nicelik. Kütle ve hızın bir ürünü.</li>\n"
 "\t\t<li><b>açısal momentum:</b> Dış bir tork tarafından etki edilmediği "
 "sürece diskin ne kadar dönmeyi sürdüreceğinin ölçüsü.</li>\n"
-"\t\t<li><b>devinimsel enerji:</b> Verilen bir gövdenin durgunluktan geçerli "
+"\t\t<li><b>devinimsel enerji:</b> Verilen bir cismin durgunluktan geçerli "
 "hızına ivmelenmesi için gereken iş.</li>\n"
 "\t\t<li><b>yarıçap:</b> Diskin ne kadar büyük olduğunu tanımlar.</li>\n"
 "\t</ul>"
@@ -366,7 +366,7 @@ msgstr ""
 #, kde-format
 msgctxt "gravitationforce.html:title"
 msgid "Gravitation Force"
-msgstr "Yerçekimi Kuvveti"
+msgstr "Yer Çekimi Kuvveti"
 
 #: objectinfo/gravitationforce.html:9
 #, kde-format
@@ -375,8 +375,8 @@ msgid ""
 "Gravitational force is an attractive force that act between bodies having "
 "mass."
 msgstr ""
-"Yerçekimi kuvveti, kütlesi olan gövdeler arasında eyleme geçer bir çekici "
-"kuvvettir."
+"Yer çekimi kuvveti, kütlesi olan cisimler arasında etkiyen bir çekim "
+"kuvvetidir."
 
 #: objectinfo/gravitationforce.html:10
 #, kde-format
@@ -392,9 +392,9 @@ msgid ""
 "is proportional to the product of the masses of the bodies and inversely "
 "proportional to square of the distance between them.</li>"
 msgstr ""
-"<li>Evrendeki her bir gövde, başka bir gövdeyi bir kuvvetle çeker; bu çekim, "
-"gövde kütlelerinin sonucuna bağlı olarak doğru oranlı, aralarındaki "
-"uzaklığın karesine ise ters oranlıdır.</li>"
+"<li>Evrendeki her cisim, başka her cismi bir kuvvetle çeker; bu çekim, "
+"cisimlerin kütlelerinin çarpımıyla doğru orantılı, aralarındaki uzaklığın "
+"karesiyle ise ters orantılıdır.</li>"
 
 #: objectinfo/gravitationforce.html:12
 #, kde-format
@@ -409,7 +409,7 @@ msgid ""
 "<li>In general relativity gravitation is explained on the basis of curvature "
 "of space-time.</li>"
 msgstr ""
-"<li>Genel görelilikte yerçekimi, uzay–zaman’ın eğriliği temelinde açıklanır."
+"<li>Genel görelilikte yer çekimi, uzay–zaman’ın eğriliği temelinde açıklanır."
 "</li>"
 
 #: objectinfo/gravitationforce.html:14
@@ -420,7 +420,7 @@ msgid ""
 "wiki/Gravitation\">Gravitation Force</a>."
 msgstr ""
 "Daha fazla ayrıntı için lütfen <a href=\"https://en.wikipedia.org/wiki/"
-"Gravitation\">Yerçekimi Kuvveti</a>’ne bakın."
+"Gravitation\">Yer Çekimi Kuvveti</a>’ne bakın."
 
 #: objectinfo/linearmotor.html:6
 #, kde-format
@@ -521,7 +521,7 @@ msgid ""
 "A pin is a joint that fixes a particular point of the body, The body can "
 "still move around the pin."
 msgstr ""
-"Pim, gövdenin belirli bir noktasını düzelten bir eklemdir. Gövde yine de "
+"Pim, cismin belirli bir noktasını sabitleyen bir eklemdir. Cisim yine de "
 "pimin çevresinde hareket edebilir."
 
 #: objectinfo/polygon.html:6
@@ -534,7 +534,7 @@ msgstr "Çokgen"
 #, kde-format
 msgctxt "polygon.html:p"
 msgid "A rigid polygon with a unique name and the following parameters:"
-msgstr "Benzersiz bir adı ve aşağıdaki parametreleri olan sert birçokgen:"
+msgstr "Benzersiz bir adı ve aşağıdaki parametreleri olan katı bir çokgen:"
 
 #: objectinfo/polygon.html:21
 #, kde-format
@@ -583,7 +583,7 @@ msgstr ""
 "bir nicelik. Kütle ve hızın bir ürünü.</li>\n"
 "\t\t<li><b>açısal momentum:</b> Dış bir tork tarafından etki edilmediği "
 "sürece çokgenin ne kadar dönmeyi sürdüreceğinin ölçüsü.</li>\n"
-"\t\t<li><b>devinimsel enerji:</b> Verilen bir gövdenin durgunluktan geçerli "
+"\t\t<li><b>devinimsel enerji:</b> Verilen bir cismin durgunluktan geçerli "
 "hızına ivmelenmesi için gereken iş.</li>\n"
 "\t\t<li><b>kesişme noktaları:</b> Çokgenin boyutunu ve şeklini tanımlayan "
 "doruklarının (köşelerinin) bir listesi. Her bir doruğun koordinatları, "
@@ -594,7 +594,7 @@ msgstr ""
 #, kde-format
 msgctxt "softbody.html:title"
 msgid "Soft body"
-msgstr "Yumuşak gövde"
+msgstr "Yumuşak cisim"
 
 #: objectinfo/softbody.html:9
 #, kde-format
@@ -605,11 +605,11 @@ msgid ""
 "simulate an <a href=\"https://en.wikipedia.org/wiki/"
 "Elasticity_(physics)\">elastic</a> or viscoelastic body."
 msgstr ""
-"Yumuşak gövde, <a href=\"objinfo:particle\">parçacıkların</a> <a href="
+"Yumuşak cisim, <a href=\"objinfo:particle\">parçacıkların</a> <a href="
 "\"objinfo:spring\">yaylar</a> tarafından birbirine bağlanan bir "
 "koleksiyonudur. Bu, bir <a href=\"https://en.wikipedia.org/wiki/"
-"Elasticity_(physics)\">esnek</a> veya ağdalı esnek bir gövdeyi benzetmek "
-"için kullanılabilir."
+"Elasticity_(physics)\">esnek</a> veya ağdalı esnek bir cismi benzetmek için "
+"kullanılabilir."
 
 #: objectinfo/spring.html:6
 #, kde-format
@@ -656,7 +656,7 @@ msgstr ""
 "düzeyidir</li>\n"
 "\t\t<li><b>sönümlenme:</b> Yayın depolanan enerjiyi söndürebilme yeteneği "
 "düzeyi, bir iç ağdalılıktır</li>\n"
-"\t\t<li><b>gövde 1 ve 2:</b> Yayın sabitleştirildiği gövdelerdir</li>\n"
+"\t\t<li><b>cisim 1 ve 2:</b> Yayın sabitleştirildiği gövdelerdir</li>\n"
 "\t\t<li><b>yerel konum 1 ve 2:</b> Yayın bozulmamış durumundaki yay "
 "uçlarının merkezine göreceli olan yerel konumlarıdır</li>\n"
 "\t\t<li><b>konum 1 ve 2:</b> Yay uçlarının global konumlarıdır</li>\n"
@@ -673,7 +673,7 @@ msgstr "Ağırlık Kuvveti"
 #, kde-format
 msgctxt "weightforce.html:p"
 msgid "Weight of an object is the force exerted on it by gravity."
-msgstr "Bir nesnenin ağırlığı, yerçekimi tarafından ona uygulaman kuvvettir."
+msgstr "Bir nesnenin ağırlığı, yer çekimi tarafından ona uygulanan kuvvettir."
 
 #: objectinfo/weightforce.html:10
 #, kde-format
@@ -692,8 +692,8 @@ msgid ""
 "<li>Where, <b>m</b> is the mass of the body</li>\n"
 "<li>and <b>g</b> is the acceleration due to gravity.</li>"
 msgstr ""
-"<li>Bunlardan, <b>m</b> gövdenin kütlesi ve</li>\n"
-"<li><b>g</b> ise yerçekimi dolaylı ivmelenmedir.</li>"
+"<li>Bunlardan, <b>m</b> cismin kütlesi ve</li>\n"
+"<li><b>g</b> ise yer çekiminden kaynaklanan ivmedir.</li>"
 
 #: objectinfo/weightforce.html:13
 #, kde-format
